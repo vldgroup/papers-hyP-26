@@ -1,0 +1,7 @@
+
+model:
+    +mace_mp:
+        model: medium-mpa-0
+
+general:
+    run_id: mpa-fine-tune

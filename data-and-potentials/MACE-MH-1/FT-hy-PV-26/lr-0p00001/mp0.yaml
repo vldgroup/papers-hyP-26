@@ -1,0 +1,8 @@
+
+model:
+    +load_model:
+        path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/database-compare/MACE-MH-1/mace-mh-1.pt
+
+general:
+    run_id: mpa-fine-tune
+    seed: 37

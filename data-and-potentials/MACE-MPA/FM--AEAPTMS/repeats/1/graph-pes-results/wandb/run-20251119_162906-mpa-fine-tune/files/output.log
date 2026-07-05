@@ -1,0 +1,178 @@
+[graph-pes INFO]: Preparing data
+[graph-pes INFO]: Setting up datasets
+[graph-pes INFO]: Pre-fitting the model on 337 samples
+[graph-pes INFO]:
+Attempting to automatically detect the offset energy for each element.
+We do this by first generating predictions for each training structure
+(up to `config.fitting.max_n_pre_fit` if specified).
+This is a slow process! If you already know the reference energies (or the
+difference in reference energies if you are fine-tuning an existing model to a
+different level of theory),
+we recommend setting `config.fitting.auto_fit_reference_energies` to `False`
+and manually specifying a `LearnableOffset` component of your model.
+
+See the "Fine-tuning" tutorial in the docs for more information:
+https://jla-gardner.github.io/graph-pes/quickstart/fine-tuning.html
+
+[graph-pes WARNING]:
+We are attempting to guess the mean per-element
+contribution for a per-structure quantity (usually
+the total energy).
+
+However, the composition of the training set is such that
+no unique solution is possible.
+
+This is probably because you are training on structures
+all with the same composition (e.g. all structures are
+of the form n H2O). Consider explicitly setting the
+per-element contributions if you know them, or
+including a variety of structures of different
+compositions in the training set.
+
+[graph-pes INFO]:
+Number of learnable params:
+    base (MACEWrapper)           : 9,063,204
+    auto_offset (LearnableOffset): 9
+
+[graph-pes INFO]: Sanity checking the model...
+[graph-pes INFO]: Starting fit...
+/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/data_connector.py:425: The 'val_dataloader' does not have many workers which may be a bottleneck. Consider increasing the value of the `num_workers` argument` to `num_workers=23` in the `DataLoader` to improve performance.
+
+[graph-pes ERROR]:
+Training failed: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript, serialized code (most recent call last):
+  File "code/__torch__/torch/fx/graph_module/___torch_mangle_47.py", line 143, in forward
+    reshape_34 = torch.reshape(einsum_23, [getitem_4, 896])
+    _17 = [reshape_12, reshape_14, reshape_17, reshape_20, reshape_22, reshape_25, reshape_27, reshape_29, reshape_32, reshape_34]
+    cat = torch.cat(_17, 1)
+          ~~~~~~~~~ <--- HERE
+    return torch.reshape(cat, add_3)
+
+Traceback of TorchScript, original code (most recent call last):
+  File "<eval_with_key>.639", line 115, in forward
+    einsum_23 = torch.functional.einsum('dbca,dbc->dba', tensordot_3, reshape_33);  tensordot_3 = reshape_33 = None
+    reshape_34 = einsum_23.reshape(getitem_4, 896);  einsum_23 = getitem_4 = None
+    cat = torch.cat([reshape_12, reshape_14, reshape_17, reshape_20, reshape_22, reshape_25, reshape_27, reshape_29, reshape_32, reshape_34], dim = 1);  reshape_12 = reshape_14 = reshape_17 = reshape_20 = reshape_22 = reshape_25 = reshape_27 = reshape_29 = reshape_32 = reshape_34 = None
+          ~~~~~~~~~ <--- HERE
+    reshape_35 = cat.reshape(add_3);  cat = add_3 = None
+    return reshape_35
+RuntimeError: CUDA out of memory. Tried to allocate 1.21 GiB. GPU 0 has a total capacity of 47.36 GiB of which 502.81 MiB is free. Process 2423442 has 12.48 GiB memory in use. Process 2425643 has 15.37 GiB memory in use. Process 2425954 has 13.50 GiB memory in use. Including non-PyTorch memory, this process has 5.46 GiB memory in use. Of the allocated memory 4.53 GiB is allocated by PyTorch, and 447.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+[graph-pes INFO]: Loading best weights from ""
+[graph-pes ERROR]: Failed to load best weights: [Errno 2] No such file or directory: ''
+Traceback (most recent call last):
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/bin/graph-pes-train", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/scripts/train.py", line 327, in main
+    train_from_config(config_dict)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/scripts/train.py", line 175, in train_from_config
+    model = train_with_lightning(
+        trainer,
+    ...<6 lines>...
+        user_eval_metrics=[],
+    )
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/training/tasks.py", line 129, in train_with_lightning
+    raise e
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/training/tasks.py", line 126, in train_with_lightning
+    trainer.fit(task, train_loader, valid_loader)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 561, in fit
+    call._call_and_handle_interrupt(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, self._fit_impl, model, train_dataloaders, val_dataloaders, datamodule, ckpt_path
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/call.py", line 48, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 599, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 1012, in _run
+    results = self._run_stage()
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 1054, in _run_stage
+    self._run_sanity_check()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 1083, in _run_sanity_check
+    val_loop.run()
+    ~~~~~~~~~~~~^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/loops/utilities.py", line 179, in _decorator
+    return loop_run(self, *args, **kwargs)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/loops/evaluation_loop.py", line 145, in run
+    self._evaluation_step(batch, batch_idx, dataloader_idx, dataloader_iter)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/loops/evaluation_loop.py", line 437, in _evaluation_step
+    output = call._call_strategy_hook(trainer, hook_name, *step_args)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/call.py", line 328, in _call_strategy_hook
+    output = fn(*args, **kwargs)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/strategies/strategy.py", line 412, in validation_step
+    return self.lightning_module.validation_step(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/training/tasks.py", line 288, in validation_step
+    return self._step(structure, "valid")
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/training/tasks.py", line 245, in _step
+    predictions = self.model.predict(graph, properties=desired_properties)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/models/addition.py", line 113, in predict
+    preds = model.predict(graph, properties=properties)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/interfaces/_mace.py", line 117, in predict
+    raw_predictions = self.model.forward(
+        _atomic_graph_to_mace_input(graph, self.z_to_one_hot),
+    ...<3 lines>...
+        compute_virials="virial" in properties,
+    )
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/mace/modules/models.py", line 412, in forward
+    node_feats, sc = interaction(
+                     ~~~~~~~~~~~^
+        node_attrs=data["node_attrs"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        edge_index=data["edge_index"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/mace/modules/blocks.py", line 962, in forward
+    mji = self.conv_tp(
+        node_feats[sender], edge_attrs, tp_weights
+    )  # [n_edges, irreps]
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/e3nn/o3/_tensor_product/_tensor_product.py", line 529, in forward
+    return self._compiled_main_left_right(x, y, real_weight)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+RuntimeError: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript, serialized code (most recent call last):
+  File "code/__torch__/torch/fx/graph_module/___torch_mangle_47.py", line 143, in forward
+    reshape_34 = torch.reshape(einsum_23, [getitem_4, 896])
+    _17 = [reshape_12, reshape_14, reshape_17, reshape_20, reshape_22, reshape_25, reshape_27, reshape_29, reshape_32, reshape_34]
+    cat = torch.cat(_17, 1)
+          ~~~~~~~~~ <--- HERE
+    return torch.reshape(cat, add_3)
+
+Traceback of TorchScript, original code (most recent call last):
+  File "<eval_with_key>.639", line 115, in forward
+    einsum_23 = torch.functional.einsum('dbca,dbc->dba', tensordot_3, reshape_33);  tensordot_3 = reshape_33 = None
+    reshape_34 = einsum_23.reshape(getitem_4, 896);  einsum_23 = getitem_4 = None
+    cat = torch.cat([reshape_12, reshape_14, reshape_17, reshape_20, reshape_22, reshape_25, reshape_27, reshape_29, reshape_32, reshape_34], dim = 1);  reshape_12 = reshape_14 = reshape_17 = reshape_20 = reshape_22 = reshape_25 = reshape_27 = reshape_29 = reshape_32 = reshape_34 = None
+          ~~~~~~~~~ <--- HERE
+    reshape_35 = cat.reshape(add_3);  cat = add_3 = None
+    return reshape_35
+RuntimeError: CUDA out of memory. Tried to allocate 1.21 GiB. GPU 0 has a total capacity of 47.36 GiB of which 502.81 MiB is free. Process 2423442 has 12.48 GiB memory in use. Process 2425643 has 15.37 GiB memory in use. Process 2425954 has 13.50 GiB memory in use. Including non-PyTorch memory, this process has 5.46 GiB memory in use. Of the allocated memory 4.53 GiB is allocated by PyTorch, and 447.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

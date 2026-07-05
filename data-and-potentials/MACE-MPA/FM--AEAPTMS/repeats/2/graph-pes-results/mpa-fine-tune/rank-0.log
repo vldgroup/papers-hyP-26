@@ -1,0 +1,24 @@
+[graph-pes INFO]: Logging to graph-pes-results/mpa-fine-tune/rank-0.log
+[graph-pes INFO]: ID for this training run: mpa-fine-tune
+[graph-pes INFO]: 
+Output for this training run can be found at:
+   └─ graph-pes-results/mpa-fine-tune
+      ├─ rank-0.log         # find a verbose log here
+      ├─ model.pt           # the best model (according to valid/loss/total)
+      ├─ lammps_model.pt    # the best model deployed to LAMMPS
+      ├─ train-config.yaml  # the complete config used for this run
+      └─ summary.yaml       # the summary of the training run
+
+[graph-pes DEBUG]: Using high precision for float32 matrix multiplications.
+[graph-pes DEBUG]: Using float32 as default dtype.
+[graph-pes DEBUG]: Using seed 77 for reproducibility.
+[graph-pes DEBUG]: 
+Logging using WandbLogger(
+  project="graph-pes",
+  entity="bianchors-university-of-oxford",
+  name="mpa-fine-tune-iter3-only-AEAPTMS",
+  id="mpa-fine-tune",
+  save_dir="graph-pes-results"
+)
+
+[graph-pes DEBUG]: Callbacks: [OffsetLogger(root=graph-pes-results/mpa-fine-tune), ScalesLogger(root=graph-pes-results/mpa-fine-tune), <graph_pes.training.callbacks.ModelTimer object at 0x7f5784dc3b60>, SaveBestModel(root=graph-pes-results/mpa-fine-tune), <graph_pes.training.callbacks.VerboseSWACallback object at 0x7f5784dc3e00>, <pytorch_lightning.callbacks.progress.rich_progress.RichProgressBar object at 0x7f57838c4050>, <pytorch_lightning.callbacks.lr_monitor.LearningRateMonitor object at 0x7f57838c41a0>, EarlyStoppingWithLogging(root=graph-pes-results/mpa-fine-tune), <pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint object at 0x7f5787d17b10>, <pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint object at 0x7f5787d17d90>]

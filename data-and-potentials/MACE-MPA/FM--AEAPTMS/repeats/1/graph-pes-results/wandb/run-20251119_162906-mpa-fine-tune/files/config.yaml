@@ -1,0 +1,133 @@
+_wandb:
+    value:
+        cli_version: 0.19.10
+        m:
+            - "1": trainer/global_step
+              "6":
+                - 3
+              "7": []
+            - "1": n_parameters
+              "5": 1
+              "6":
+                - 1
+                - 3
+              "7": []
+            - "1": n_learnable_parameters
+              "5": 1
+              "6":
+                - 1
+                - 3
+              "7": []
+        python_version: 3.13.3
+        t:
+            "1":
+                - 1
+                - 5
+                - 9
+                - 53
+                - 55
+                - 103
+                - 105
+            "2":
+                - 1
+                - 5
+                - 9
+                - 53
+                - 55
+                - 103
+                - 105
+            "3":
+                - 5
+                - 7
+                - 13
+                - 14
+                - 23
+                - 55
+                - 62
+                - 66
+            "4": 3.13.3
+            "5": 0.19.10
+            "8":
+                - 5
+            "12": 0.19.10
+            "13": linux-x86_64
+data:
+    value:
+        test:
+            +file_dataset:
+                cutoff: 6
+                path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/iter3-all-FT-on-AEAPTMS/test-iter1-2-3-graph-pes.extxyz
+        train:
+            +file_dataset:
+                cutoff: 6
+                path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/iter3-only-AEAPTMS/plus-added-relaxed/added-all-relaxed/AEAPTMS-iter1-2-3-train-without-valid.extxyz
+        valid:
+            +file_dataset:
+                cutoff: 6
+                path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/augment-atoms/augmented-3000-structures-iter3-FT-hy-PV-25-E-F-S-5-10-1/valid.extxyz
+fitting:
+    value:
+        auto_fit_reference_energies: true
+        callbacks: []
+        early_stopping:
+            monitor: valid/metrics/forces_rmse
+            patience: 15
+        early_stopping_patience: null
+        loader_kwargs:
+            batch_size: 4
+            num_workers: 1
+            persistent_workers: true
+            pin_memory: false
+        max_n_pre_fit: 5000
+        optimizer:
+            +Optimizer:
+                lr: 0.0001
+                name: Adam
+        pre_fit_model: true
+        scheduler:
+            +LRScheduler:
+                factor: 0.5
+                name: ReduceLROnPlateau
+                patience: 5
+        swa:
+            lr: 0.0001
+            start: 0.8
+        trainer_kwargs:
+            accelerator: gpu
+            enable_model_summary: false
+            max_epochs: 100
+general:
+    value:
+        log_level: INFO
+        progress: rich
+        root_dir: graph-pes-results
+        run_id: mpa-fine-tune
+        seed: 13
+        torch:
+            dtype: float32
+            float32_matmul_precision: high
+lammps_model_path:
+    value: graph-pes-results/mpa-fine-tune/lammps_model.pt
+loss:
+    value:
+        - +PerAtomEnergyLoss:
+            weight: 1
+        - +ForceRMSE:
+            weight: 50
+        - +PropertyLoss:
+            metric: RMSE
+            property: virial
+            weight: 1
+model:
+    value:
+        +load_model:
+            path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/database-compare/MACE-MPA/FT-hy-PV-RSS-all/graph-pes-results/mpa-fine-tune/model.pt
+        +mace_mp:
+            model: medium-mpa-0
+model_path:
+    value: graph-pes-results/mpa-fine-tune/model.pt
+wandb:
+    value:
+        entity: bianchors-university-of-oxford
+        name: mpa-fine-tune-iter3-only-AEAPTMS
+        project: graph-pes

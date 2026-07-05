@@ -1,0 +1,58 @@
+
+data:
+    train:
+        +file_dataset:
+            path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/iter3-all-FT-hy-PV-25-all-RSS/added-all-relaxed/AEAPTMS-iter1-2-3-train-without-valid.extxyz
+            cutoff: 6.0
+    valid:
+        +file_dataset:
+            path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/iter3-all-FT-hy-PV-25-all-RSS/valid.extxyz
+            cutoff: 6.0
+    test:
+        +file_dataset: 
+            path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/iter3-all-FT-hy-PV-25-all-RSS/test-iter1-2-3-graph-pes.extxyz 
+            cutoff: 6.0
+
+loss:
+    - +PerAtomEnergyLoss:
+        weight: 1.0
+    - +ForceRMSE:
+        weight: 50.0
+    - +PropertyLoss:
+        property: virial
+        metric: RMSE
+        weight: 1
+
+model:
+    +load_model:
+        path: /u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/database-compare/MACE-MPA/FT-hy-PV-RSS-all/graph-pes-results/mpa-fine-tune/model.pt
+fitting:
+    early_stopping:
+        monitor: valid/metrics/forces_rmse
+        patience: 15
+        
+    trainer_kwargs:
+        max_epochs: 100
+        accelerator: gpu
+    
+    swa: 
+        lr: 0.0001
+        start: 0.8 
+
+    optimizer:
+        +Optimizer:
+            name: Adam
+            lr: 0.0001
+
+    scheduler:
+        +LRScheduler:
+            name: ReduceLROnPlateau
+            factor: 0.5
+            patience: 5
+    auto_fit_reference_energies: true
+
+wandb:
+  project: graph-pes
+  entity: bianchors-university-of-oxford
+  name: mpa-fine-tune-iter3-only-AEAPTMS-FT-all
+

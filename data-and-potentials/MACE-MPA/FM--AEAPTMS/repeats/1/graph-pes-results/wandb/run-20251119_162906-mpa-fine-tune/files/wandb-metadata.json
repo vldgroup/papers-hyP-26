@@ -1,0 +1,29 @@
+{
+  "os": "Linux-4.18.0-553.81.1.el8_10.x86_64-x86_64-with-glibc2.28",
+  "python": "CPython 3.13.3",
+  "startedAt": "2025-11-19T16:29:06.103296Z",
+  "args": [
+    "fine-tune.yaml",
+    "mp0.yaml"
+  ],
+  "program": "/u/vld/magd5247/miniconda3/envs/graph-pes_env/bin/graph-pes-train",
+  "email": "cabpasca2@gmail.com",
+  "root": "graph-pes-results",
+  "host": "vld-gpu02.chem.ox.ac.uk",
+  "executable": "/u/vld/magd5247/miniconda3/envs/graph-pes_env/bin/python3.13",
+  "cpu_count": 24,
+  "cpu_count_logical": 24,
+  "disk": {
+    "/": {
+      "total": "2028533112832",
+      "used": "1849958801408"
+    }
+  },
+  "memory": {
+    "total": "134484004864"
+  },
+  "cpu": {
+    "count": 24,
+    "countLogical": 24
+  }
+}

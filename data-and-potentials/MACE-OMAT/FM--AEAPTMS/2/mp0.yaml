@@ -1,0 +1,8 @@
+
+model:
+    +mace_mp:
+        model: medium-omat-0
+
+general:
+    seed: 77
+    run_id: omat-fine-tune

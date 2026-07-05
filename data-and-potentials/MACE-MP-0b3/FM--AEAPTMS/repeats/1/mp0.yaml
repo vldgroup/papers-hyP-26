@@ -1,0 +1,8 @@
+
+model:
+    +mace_mp:
+        model: medium-0b3
+
+general:
+    seed: 13
+    run_id: mp0-fine-tune

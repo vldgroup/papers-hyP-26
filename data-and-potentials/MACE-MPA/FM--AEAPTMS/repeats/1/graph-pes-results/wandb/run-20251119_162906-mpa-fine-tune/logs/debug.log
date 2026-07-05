@@ -1,0 +1,25 @@
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_setup.py:_flush():68] Current SDK version is 0.19.10
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_setup.py:_flush():68] Configure stats pid to 2471926
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_setup.py:_flush():68] Loading settings from /u/vld/magd5247/.config/wandb/settings
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_setup.py:_flush():68] Loading settings from /home/vld-gpu02/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/database-compare/MACE-MPA/iter3-only-AEAPTMS/repeats/1/wandb/settings
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_setup.py:_flush():68] Loading settings from environment variables
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_init.py:setup_run_log_directory():724] Logging user logs to graph-pes-results/wandb/run-20251119_162906-mpa-fine-tune/logs/debug.log
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_init.py:setup_run_log_directory():725] Logging internal logs to graph-pes-results/wandb/run-20251119_162906-mpa-fine-tune/logs/debug-internal.log
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_init.py:init():852] calling init triggers
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_init.py:init():857] wandb.init called with sweep_config: {}
+config: {'_wandb': {}}
+2025-11-19 16:29:06,101 INFO    MainThread:2471926 [wandb_init.py:init():893] starting backend
+2025-11-19 16:29:06,102 INFO    MainThread:2471926 [wandb_init.py:init():897] sending inform_init request
+2025-11-19 16:29:06,103 INFO    MainThread:2471926 [backend.py:_multiprocessing_setup():101] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2025-11-19 16:29:06,103 INFO    MainThread:2471926 [wandb_init.py:init():907] backend started and connected
+2025-11-19 16:29:06,104 INFO    MainThread:2471926 [wandb_init.py:init():1002] updated telemetry
+2025-11-19 16:29:06,104 INFO    MainThread:2471926 [wandb_init.py:init():1026] communicating run to backend with 90.0 second timeout
+2025-11-19 16:29:06,751 INFO    MainThread:2471926 [wandb_init.py:init():1096] run resumed
+2025-11-19 16:29:06,753 INFO    MainThread:2471926 [wandb_init.py:init():1101] starting run threads in backend
+2025-11-19 16:29:06,958 INFO    MainThread:2471926 [wandb_run.py:_console_start():2566] atexit reg
+2025-11-19 16:29:06,958 INFO    MainThread:2471926 [wandb_run.py:_redirect():2414] redirect: wrap_raw
+2025-11-19 16:29:06,958 INFO    MainThread:2471926 [wandb_run.py:_redirect():2483] Wrapping output streams.
+2025-11-19 16:29:06,959 INFO    MainThread:2471926 [wandb_run.py:_redirect():2506] Redirects installed.
+2025-11-19 16:29:06,959 INFO    MainThread:2471926 [wandb_init.py:init():1147] run started, returning control to user process
+2025-11-19 16:29:06,960 INFO    MainThread:2471926 [wandb_run.py:_config_callback():1429] config_cb None None {'general': {'seed': 13, 'root_dir': 'graph-pes-results', 'run_id': 'mpa-fine-tune', 'log_level': 'INFO', 'progress': 'rich', 'torch': {'dtype': 'float32', 'float32_matmul_precision': 'high'}}, 'fitting': {'pre_fit_model': True, 'max_n_pre_fit': 5000, 'trainer_kwargs': {'max_epochs': 100, 'accelerator': 'gpu', 'enable_model_summary': False}, 'loader_kwargs': {'num_workers': 1, 'persistent_workers': True, 'batch_size': 4, 'pin_memory': False}, 'callbacks': [], 'scheduler': {'+LRScheduler': {'name': 'ReduceLROnPlateau', 'factor': 0.5, 'patience': 5}}, 'swa': {'lr': 0.0001, 'start': 0.8}, 'early_stopping': {'monitor': 'valid/metrics/forces_rmse', 'patience': 15}, 'auto_fit_reference_energies': True, 'early_stopping_patience': None, 'optimizer': {'+Optimizer': {'name': 'Adam', 'lr': 0.0001}}}, 'wandb': {'project': 'graph-pes', 'entity': 'bianchors-university-of-oxford', 'name': 'mpa-fine-tune-iter3-only-AEAPTMS'}, 'data': {'train': {'+file_dataset': {'path': '/u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/iter3-only-AEAPTMS/plus-added-relaxed/added-all-relaxed/AEAPTMS-iter1-2-3-train-without-valid.extxyz', 'cutoff': 6.0}}, 'valid': {'+file_dataset': {'path': '/u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/augment-atoms/augmented-3000-structures-iter3-FT-hy-PV-25-E-F-S-5-10-1/valid.extxyz', 'cutoff': 6.0}}, 'test': {'+file_dataset': {'path': '/u/vld/magd5247/MACE-PV-25/MACE-PV-hybrid/fine-tuning-MACE-MP/AEAPTMS-surface-module/iter3-all-FT-on-AEAPTMS/test-iter1-2-3-graph-pes.extxyz', 'cutoff': 6.0}}}, 'loss': [{'+PerAtomEnergyLoss': {'weight': 1.0}}, {'+ForceRMSE': {'weight': 50.0}}, {'+PropertyLoss': {'property': 'virial', 'metric': 'RMSE', 'weight': 1.0}}], 'model': {'+mace_mp': {'model': 'medium-mpa-0'}}}
+2025-11-19 17:36:27,966 INFO    MsgRouterThr:2471926 [mailbox.py:close():129] [no run ID] Closing mailbox, abandoning 1 handles.

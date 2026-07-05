@@ -1,0 +1,61 @@
+
+CondaError: Run 'conda init' before 'conda activate'
+
+/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+[graph-pes INFO]: Started `graph-pes-train` at 2025-11-19 16:29:40.458
+/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/mace/calculators/foundations_models.py:169: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  return torch.load(model_path, map_location=device)
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+[graph-pes INFO]: Successfully parsed config.
+[graph-pes INFO]: Logging to graph-pes-results/mpa-fine-tune/rank-0.log
+[graph-pes INFO]: ID for this training run: mpa-fine-tune
+[graph-pes INFO]: 
+Output for this training run can be found at:
+   └─ graph-pes-results/mpa-fine-tune
+      ├─ rank-0.log         # find a verbose log here
+      ├─ model.pt           # the best model (according to valid/loss/total)
+      ├─ lammps_model.pt    # the best model deployed to LAMMPS
+      ├─ train-config.yaml  # the complete config used for this run
+      └─ summary.yaml       # the summary of the training run
+
+/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/torch/cuda/__init__.py:734: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Traceback (most recent call last):
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/bin/graph-pes-train", line 8, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/scripts/train.py", line 327, in main
+    train_from_config(config_dict)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/scripts/train.py", line 138, in train_from_config
+    trainer = trainer_from_config(config, output_dir)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/graph_pes/scripts/train.py", line 311, in trainer_from_config
+    return pl.Trainer(
+           ~~~~~~~~~~^
+        **trainer_kwargs,
+        ^^^^^^^^^^^^^^^^^
+        logger=lightning_logger,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+        callbacks=callbacks,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/utilities/argparse.py", line 70, in insert_env_defaults
+    return fn(self, **kwargs)
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/trainer.py", line 404, in __init__
+    self._accelerator_connector = _AcceleratorConnector(
+                                  ~~~~~~~~~~~~~~~~~~~~~^
+        devices=devices,
+        ^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+        plugins=plugins,
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/accelerator_connector.py", line 144, in __init__
+    self._accelerator_flag = self._choose_gpu_accelerator_backend()
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/u/vld/magd5247/miniconda3/envs/graph-pes_env/lib/python3.13/site-packages/pytorch_lightning/trainer/connectors/accelerator_connector.py", line 354, in _choose_gpu_accelerator_backend
+    raise MisconfigurationException("No supported gpu backend found!")
+lightning_fabric.utilities.exceptions.MisconfigurationException: No supported gpu backend found!

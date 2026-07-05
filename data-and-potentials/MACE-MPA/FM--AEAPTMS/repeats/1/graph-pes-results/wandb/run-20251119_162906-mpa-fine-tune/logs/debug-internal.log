@@ -1,0 +1,15 @@
+{"time":"2025-11-19T16:29:06.112955765Z","level":"INFO","msg":"stream: starting","core version":"0.19.10","symlink path":"graph-pes-results/wandb/run-20251119_162906-mpa-fine-tune/logs/debug-core.log"}
+{"time":"2025-11-19T16:29:06.356376843Z","level":"INFO","msg":"created new stream","id":"mpa-fine-tune"}
+{"time":"2025-11-19T16:29:06.356401451Z","level":"INFO","msg":"stream: started","id":"mpa-fine-tune"}
+{"time":"2025-11-19T16:29:06.357031086Z","level":"INFO","msg":"handler: started","stream_id":"mpa-fine-tune"}
+{"time":"2025-11-19T16:29:06.357049682Z","level":"INFO","msg":"writer: Do: started","stream_id":"mpa-fine-tune"}
+{"time":"2025-11-19T16:29:06.357169403Z","level":"INFO","msg":"sender: started","stream_id":"mpa-fine-tune"}
+{"time":"2025-11-19T16:29:06.759296824Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2025-11-19T17:36:27.967395349Z","level":"INFO","msg":"stream: closing","id":"mpa-fine-tune"}
+{"time":"2025-11-19T17:36:27.967429344Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2025-11-19T17:36:27.967462919Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2025-11-19T17:36:28.613539593Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-11-19T17:36:28.861836293Z","level":"INFO","msg":"handler: closed","stream_id":"mpa-fine-tune"}
+{"time":"2025-11-19T17:36:28.86187074Z","level":"INFO","msg":"sender: closed","stream_id":"mpa-fine-tune"}
+{"time":"2025-11-19T17:36:28.861859688Z","level":"INFO","msg":"writer: Close: closed","stream_id":"mpa-fine-tune"}
+{"time":"2025-11-19T17:36:28.861931056Z","level":"INFO","msg":"stream: closed","id":"mpa-fine-tune"}

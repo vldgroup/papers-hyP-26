@@ -1,0 +1,1869 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<modeling>
+ <generator>
+  <i name="program" type="string">vasp </i>
+  <i name="version" type="string">6.5.0  </i>
+  <i name="subversion" type="string">16Dec24 (build Jan 20 2025 08:32:48) complex                          parallel </i>
+  <i name="platform" type="string">HPECrayEX_GCC </i>
+  <i name="date" type="string">2025 10 29 </i>
+  <i name="time" type="string">09:06:44 </i>
+ </generator>
+ <incar>
+  <i type="string" name="PREC">Accurate</i>
+  <i type="string" name="ALGO">Fast</i>
+  <i type="int" name="ICHARG">     1</i>
+  <i type="int" name="NELM">   200</i>
+  <i type="int" name="IBRION">     2</i>
+  <i name="EDIFF">      0.00005000</i>
+  <i name="EDIFFG">     -0.01000000</i>
+  <i type="int" name="NSW">    80</i>
+  <i type="int" name="ISIF">     2</i>
+  <i type="int" name="ISYM">     0</i>
+  <i name="SYMPREC">      0.00000001</i>
+  <i name="ENCUT">    600.00000000</i>
+  <i name="POTIM">      0.50000000</i>
+  <i type="logical" name="LREAL"> F  </i>
+  <i type="int" name="ISMEAR">     0</i>
+  <i name="SIGMA">      0.05000000</i>
+  <i name="KSPACING">      0.30000000</i>
+  <i type="int" name="LMAXMIX">     4</i>
+  <i type="logical" name="LWAVE"> F  </i>
+  <i type="logical" name="LCHARG"> F  </i>
+  <i type="string" name="METAGGA">SCAN</i>
+ </incar>
+ <primitive_cell>
+  <structure name="primitive_cell" >
+   <crystal>
+    <varray name="basis" >
+     <v>      20.00000000       0.00000000       0.00000000 </v>
+     <v>       0.00000000      20.00000000       0.00000000 </v>
+     <v>       0.00000000       0.00000000      20.00000000 </v>
+    </varray>
+    <i name="volume">   8000.00000000 </i>
+    <varray name="rec_basis" >
+     <v>       0.05000000       0.00000000       0.00000000 </v>
+     <v>       0.00000000       0.05000000       0.00000000 </v>
+     <v>       0.00000000       0.00000000       0.05000000 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.17323064       0.92354985       0.91149729 </v>
+    <v>       0.98924489       0.89624000       0.90902373 </v>
+    <v>       0.11073780       0.88583184       0.91356919 </v>
+    <v>       0.05179973       0.93292926       0.90683209 </v>
+    <v>       0.93056369       0.93877293       0.90383239 </v>
+    <v>       0.86663232       0.89788581       0.90476656 </v>
+    <v>       0.80403878       0.94164168       0.90006220 </v>
+    <v>       0.67264791       0.80956638       0.99095487 </v>
+    <v>       0.63622117       0.99308131       0.92799365 </v>
+    <v>       0.67034156       0.81684173       0.80202256 </v>
+    <v>       0.72471279       0.89455120       0.90039745 </v>
+    <v>       0.71929910       0.86017218       0.97431095 </v>
+    <v>       0.65896598       0.94106112       0.88569315 </v>
+    <v>       0.72507563       0.83904549       0.84108624 </v>
+    <v>       0.21267505       0.89310810       0.92087135 </v>
+    <v>       0.18069375       0.94303743       0.86521397 </v>
+    <v>       0.10753100       0.86040822       0.96179909 </v>
+    <v>       0.10699080       0.84687250       0.87467643 </v>
+    <v>       0.05758086       0.96283385       0.86054208 </v>
+    <v>       0.05257088       0.96849863       0.94837889 </v>
+    <v>       0.98834139       0.86196429       0.87145597 </v>
+    <v>       0.93100680       0.97308878       0.94657680 </v>
+    <v>       0.93135743       0.97047949       0.85846820 </v>
+    <v>       0.86725963       0.86238635       0.86298327 </v>
+    <v>       0.86543896       0.86804534       0.95056708 </v>
+    <v>       0.80323957       0.97710313       0.94193779 </v>
+    <v>       0.80567113       0.97202195       0.85443325 </v>
+    <v>       0.67906485       0.79718176       0.04364063 </v>
+    <v>       0.62117944       0.82649239       0.98294091 </v>
+    <v>       0.68137225       0.76457366       0.96106912 </v>
+    <v>       0.66981577       0.03622871       0.92569340 </v>
+    <v>       0.58682145       0.00853744       0.91087415 </v>
+    <v>       0.63262609       0.97627707       0.97995299 </v>
+    <v>       0.69004493       0.79508595       0.75607892 </v>
+    <v>       0.64182605       0.77856738       0.82877043 </v>
+    <v>       0.63701990       0.85830180       0.78966296 </v>
+   </varray>
+  </structure>
+  <varray name="primitive_index" >
+   <v type="int" >        1 </v>
+   <v type="int" >        2 </v>
+   <v type="int" >        3 </v>
+   <v type="int" >        4 </v>
+   <v type="int" >        5 </v>
+   <v type="int" >        6 </v>
+   <v type="int" >        7 </v>
+   <v type="int" >        8 </v>
+   <v type="int" >        9 </v>
+   <v type="int" >       10 </v>
+   <v type="int" >       11 </v>
+   <v type="int" >       12 </v>
+   <v type="int" >       13 </v>
+   <v type="int" >       14 </v>
+   <v type="int" >       15 </v>
+   <v type="int" >       16 </v>
+   <v type="int" >       17 </v>
+   <v type="int" >       18 </v>
+   <v type="int" >       19 </v>
+   <v type="int" >       20 </v>
+   <v type="int" >       21 </v>
+   <v type="int" >       22 </v>
+   <v type="int" >       23 </v>
+   <v type="int" >       24 </v>
+   <v type="int" >       25 </v>
+   <v type="int" >       26 </v>
+   <v type="int" >       27 </v>
+   <v type="int" >       28 </v>
+   <v type="int" >       29 </v>
+   <v type="int" >       30 </v>
+   <v type="int" >       31 </v>
+   <v type="int" >       32 </v>
+   <v type="int" >       33 </v>
+   <v type="int" >       34 </v>
+   <v type="int" >       35 </v>
+   <v type="int" >       36 </v>
+  </varray>
+ </primitive_cell>
+ <kpoints>
+  <generation param="Gamma">
+   <v type="int" name="divisions">       2        2        2 </v>
+   <v name="usershift">      0.00000000       0.00000000       0.00000000 </v>
+   <v name="genvec1">      0.50000000       0.00000000       0.00000000 </v>
+   <v name="genvec2">      0.00000000       0.50000000       0.00000000 </v>
+   <v name="genvec3">      0.00000000       0.00000000       0.50000000 </v>
+   <v name="shift">      0.00000000       0.00000000       0.00000000 </v>
+  </generation>
+  <varray name="kpointlist" >
+   <v>       0.00000000       0.00000000       0.00000000 </v>
+   <v>       0.50000000       0.00000000       0.00000000 </v>
+   <v>       0.00000000       0.50000000       0.00000000 </v>
+   <v>       0.00000000       0.00000000       0.50000000 </v>
+   <v>       0.50000000       0.50000000       0.00000000 </v>
+   <v>       0.00000000       0.50000000       0.50000000 </v>
+   <v>       0.50000000       0.00000000       0.50000000 </v>
+   <v>       0.50000000       0.50000000       0.50000000 </v>
+  </varray>
+  <varray name="weights" >
+   <v>       0.12500000 </v>
+   <v>       0.12500000 </v>
+   <v>       0.12500000 </v>
+   <v>       0.12500000 </v>
+   <v>       0.12500000 </v>
+   <v>       0.12500000 </v>
+   <v>       0.12500000 </v>
+   <v>       0.12500000 </v>
+  </varray>
+ </kpoints>
+ <parameters>
+  <separator name="general" >
+   <i type="string" name="SYSTEM">unknown system</i>
+   <i type="logical" name="LCOMPAT"> F  </i>
+  </separator>
+  <separator name="electronic" >
+   <i type="string" name="PREC">accura</i>
+   <i name="ENMAX">    600.00000000</i>
+   <i name="ENAUG">    644.87300000</i>
+   <i name="EDIFF">      0.00005000</i>
+   <i type="int" name="IALGO">    68</i>
+   <i type="int" name="IWAVPR">    11</i>
+   <i type="int" name="NBANDS">    64</i>
+   <i type="int" name="NBANDSLOW">    -1</i>
+   <i type="int" name="NBANDSHIGH">    -1</i>
+   <i name="NELECT">     86.00000000</i>
+   <i type="int" name="TURBO">     0</i>
+   <i type="int" name="IRESTART">     0</i>
+   <i type="int" name="NREBOOT">     0</i>
+   <i type="int" name="NMIN">     0</i>
+   <i name="EREF">      0.00000000</i>
+   <separator name="electronic smearing" >
+    <i type="int" name="ISMEAR">     0</i>
+    <i name="SIGMA">      0.05000000</i>
+    <i name="KSPACING">      0.30000000</i>
+    <i type="logical" name="KGAMMA"> T  </i>
+    <i type="logical" name="KBLOWUP"> T  </i>
+   </separator>
+   <separator name="electronic projectors" >
+    <i type="logical" name="LREAL"> F  </i>
+    <v name="ROPT">      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000</v>
+    <i type="int" name="LMAXPAW">  -100</i>
+    <i type="int" name="LMAXMIX">     4</i>
+    <i type="logical" name="NLSPLINE"> F  </i>
+   </separator>
+   <separator name="electronic startup" >
+    <i type="int" name="ISTART">     0</i>
+    <i type="int" name="ICHARG">     1</i>
+    <i type="int" name="INIWAV">     1</i>
+   </separator>
+   <separator name="electronic spin" >
+    <i type="int" name="ISPIN">     1</i>
+    <i type="logical" name="LNONCOLLINEAR"> F  </i>
+    <v name="MAGMOM">      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000
+      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000</v>
+    <i name="NUPDOWN">     -1.00000000</i>
+    <i type="logical" name="LSORBIT"> F  </i>
+    <v name="SAXIS">      0.00000000      0.00000000      1.00000000</v>
+    <i type="logical" name="LSPIRAL"> F  </i>
+    <v name="QSPIRAL">      0.00000000      0.00000000      0.00000000</v>
+    <i type="logical" name="LZEROZ"> F  </i>
+   </separator>
+   <separator name="electronic exchange-correlation" >
+    <i type="logical" name="LASPH"> F  </i>
+   </separator>
+   <separator name="electronic convergence" >
+    <i type="int" name="NELM">   200</i>
+    <i type="int" name="NELMDL">    -5</i>
+    <i type="int" name="NELMIN">     2</i>
+    <i name="ENINI">    600.00000000</i>
+    <separator name="electronic convergence detail" >
+     <i type="logical" name="LDIAG"> T  </i>
+     <i type="logical" name="LSUBROT"> F  </i>
+     <i name="WEIMIN">      0.00100000</i>
+     <i name="EBREAK">      0.00000020</i>
+     <i name="DEPER">      0.30000000</i>
+     <i type="int" name="NRMM">     4</i>
+     <i name="TIME">      0.40000000</i>
+    </separator>
+   </separator>
+   <separator name="electronic mixer" >
+    <i name="AMIX">      0.40000000</i>
+    <i name="BMIX">      1.00000000</i>
+    <i name="AMIN">      0.10000000</i>
+    <i name="AMIX_MAG">      1.60000000</i>
+    <i name="BMIX_MAG">      1.00000000</i>
+    <separator name="electronic mixer details" >
+     <i type="int" name="IMIX">     4</i>
+     <i type="logical" name="MIXFIRST"> F  </i>
+     <i type="int" name="MAXMIX">   -45</i>
+     <i name="WC">    100.00000000</i>
+     <i type="int" name="INIMIX">     1</i>
+     <i type="int" name="MIXPRE">     1</i>
+     <i type="int" name="MREMOVE">     5</i>
+    </separator>
+   </separator>
+   <separator name="electronic dipolcorrection" >
+    <i type="logical" name="LDIPOL"> F  </i>
+    <i type="logical" name="LMONO"> F  </i>
+    <i type="int" name="IDIPOL">     0</i>
+    <i name="EPSILON">      1.00000000</i>
+    <v name="DIPOL">   -100.00000000   -100.00000000   -100.00000000</v>
+    <i name="EFIELD">      0.00000000</i>
+    <i type="logical" name="LVACPOTAV"> F  </i>
+   </separator>
+  </separator>
+  <separator name="grids" >
+   <i type="int" name="NGX">   160</i>
+   <i type="int" name="NGY">   160</i>
+   <i type="int" name="NGZ">   160</i>
+   <i type="int" name="NGXF">   320</i>
+   <i type="int" name="NGYF">   320</i>
+   <i type="int" name="NGZF">   320</i>
+   <i type="logical" name="ADDGRID"> F  </i>
+  </separator>
+  <separator name="ionic" >
+   <i type="int" name="NSW">    80</i>
+   <i type="int" name="IBRION">     2</i>
+   <i type="int" name="MDALGO">     0</i>
+   <i type="int" name="ISIF">     2</i>
+   <i name="PSTRESS">      0.00000000</i>
+   <i name="EDIFFG">     -0.01000000</i>
+   <i type="int" name="NFREE">     1</i>
+   <i name="POTIM">      0.50000000</i>
+   <i name="SMASS">     -3.00000000</i>
+   <i name="SCALEE">      1.00000000</i>
+  </separator>
+  <separator name="ionic md" >
+   <i name="TEBEG">      0.00010000</i>
+   <i name="TEEND">      0.00010000</i>
+   <i type="int" name="NBLOCK">     1</i>
+   <i type="int" name="KBLOCK">    80</i>
+   <i type="int" name="NPACO">   256</i>
+   <i name="APACO">     10.00000000</i>
+  </separator>
+  <separator name="symmetry" >
+   <i type="int" name="ISYM">     0</i>
+   <i name="SYMPREC">      0.00000001</i>
+  </separator>
+  <separator name="dos" >
+   <i type="int" name="LORBIT">     0</i>
+   <v name="RWIGS">     -1.00000000     -1.00000000     -1.00000000     -1.00000000     -1.00000000</v>
+   <i type="int" name="NEDOS">   301</i>
+   <i name="EMIN">     10.00000000</i>
+   <i name="EMAX">    -10.00000000</i>
+   <i name="EFERMI">      0.00000000</i>
+  </separator>
+  <separator name="writing" >
+   <i type="int" name="NWRITE">     2</i>
+   <i type="logical" name="LWAVE"> F  </i>
+   <i type="logical" name="LDOWNSAMPLE"> F  </i>
+   <i type="logical" name="LCHARG"> F  </i>
+   <i type="logical" name="LPARD"> F  </i>
+   <i type="logical" name="LVTOT"> F  </i>
+   <i type="logical" name="LVHAR"> F  </i>
+   <i type="logical" name="LELF"> F  </i>
+   <i type="logical" name="LOPTICS"> F  </i>
+   <v name="STM">      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <separator name="performance" >
+   <i type="int" name="NPAR">     8</i>
+   <i type="int" name="NSIM">     4</i>
+   <i type="int" name="NBLK">    -1</i>
+   <i type="logical" name="LPLANE"> T  </i>
+   <i type="logical" name="LSCALAPACK"> T  </i>
+   <i type="logical" name="LSCAAWARE"> F  </i>
+   <i type="logical" name="LSCALU"> F  </i>
+   <i type="logical" name="LASYNC"> F  </i>
+   <i type="logical" name="LORBITALREAL"> F  </i>
+  </separator>
+  <separator name="miscellaneous" >
+   <i type="int" name="IDIOT">     3</i>
+   <i type="int" name="PHON_NSTRUCT">    -1</i>
+   <i type="logical" name="LMUSIC"> F  </i>
+   <v name="POMASS">     14.00100000     12.01100000     28.08500000     16.00000000      1.00000000</v>
+   <v name="DARWINR">      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000</v>
+   <v name="DARWINV">      1.00000000      1.00000000      1.00000000      1.00000000      1.00000000</v>
+   <i type="logical" name="LCORR"> T  </i>
+  </separator>
+  <i type="logical" name="GGA_COMPAT"> T  </i>
+  <i type="logical" name="LBERRY"> F  </i>
+  <i type="int" name="ICORELEVEL">     0</i>
+  <i type="logical" name="LDAU"> F  </i>
+  <i type="int" name="I_CONSTRAINED_M">     0</i>
+  <separator name="electronic exchange-correlation" >
+   <i type="string" name="METAGGA">SCAN</i>
+   <i type="string" name="XC_C">1</i>
+   <i type="int" name="VOSKOWN">     0</i>
+   <i type="logical" name="LHFCALC"> F  </i>
+   <i type="string" name="PRECFOCK"></i>
+   <i type="logical" name="LSYMGRAD"> F  </i>
+   <i type="logical" name="LHFONE"> F  </i>
+   <i type="logical" name="LRHFCALC"> F  </i>
+   <i type="logical" name="LTHOMAS"> F  </i>
+   <i type="logical" name="LMODELHF"> F  </i>
+   <i type="logical" name="LFOCKACE"> F  </i>
+   <i name="ENCUT4O">     -1.00000000</i>
+   <i type="int" name="EXXOEP">     0</i>
+   <i type="int" name="FOURORBIT">     0</i>
+   <i name="AEXX">      0.00000000</i>
+   <i name="HFALPHA">      0.00000000</i>
+   <i name="MCALPHA">      0.00000000</i>
+   <i name="ALDAX">      1.00000000</i>
+   <i name="AGGAX">      1.00000000</i>
+   <i name="AMGGAX">      1.00000000</i>
+   <i name="ALDAC">      1.00000000</i>
+   <i name="AGGAC">      1.00000000</i>
+   <i name="AMGGAC">      1.00000000</i>
+   <i type="int" name="NKREDX">     1</i>
+   <i type="int" name="NKREDY">     1</i>
+   <i type="int" name="NKREDZ">     1</i>
+   <i type="logical" name="SHIFTRED"> F  </i>
+   <i type="logical" name="ODDONLY"> F  </i>
+   <i type="logical" name="EVENONLY"> F  </i>
+   <i type="int" name="LMAXFOCK">     0</i>
+   <i type="int" name="NMAXFOCKAE">     0</i>
+   <i type="logical" name="LFOCKAEDFT"> F  </i>
+   <i name="HFSCREEN">      0.00000000</i>
+   <i name="HFSCREENC">      0.00000000</i>
+   <i type="int" name="NBANDSGWLOW">     0</i>
+  </separator>
+  <separator name="vdW DFT" >
+   <i type="logical" name="LUSE_VDW"> F  </i>
+   <i type="int" name="IVDW_NL">    -1</i>
+   <i type="logical" name="LSPIN_VDW"> F  </i>
+   <i name="ZAB_VDW">     -0.84910000</i>
+   <i name="GAMMA_VDW">      1.39626340</i>
+   <i name="ALPHA_VDW">      0.00000000</i>
+   <i name="PARAM1">      0.12340000</i>
+   <i name="PARAM2">      1.00000000</i>
+   <i name="BPARAM">      6.30000000</i>
+   <i name="CPARAM">      0.00930000</i>
+  </separator>
+  <separator name="model GW" >
+   <i type="int" name="MODEL_GW">     0</i>
+   <i name="MODEL_EPS0">    133.33333333</i>
+   <i name="MODEL_ALPHA">      1.00000000</i>
+  </separator>
+  <separator name="linear response parameters" >
+   <i type="logical" name="LEPSILON"> F  </i>
+   <i type="logical" name="LRPA"> F  </i>
+   <i type="logical" name="LNABLA"> F  </i>
+   <i type="logical" name="LVEL"> F  </i>
+   <i name="CSHIFT">      0.10000000</i>
+   <i name="OMEGAMAX">     -1.00000000</i>
+   <i name="DEG_THRESHOLD">      0.00200000</i>
+   <i name="RTIME">     -0.10000000</i>
+   <i name="WPLASMAI">      0.00000000</i>
+   <v name="DFIELD">      0.00000000      0.00000000      0.00000000</v>
+   <v name="WPLASMA">      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <separator name="orbital magnetization" >
+   <i type="logical" name="NUCIND"> F  </i>
+   <v name="MAGPOS">      0.00000000      0.00000000      0.00000000</v>
+   <i type="logical" name="LNICSALL"> T  </i>
+   <i type="logical" name="ORBITALMAG"> F  </i>
+   <i type="logical" name="LMAGBLOCH"> F  </i>
+   <i type="logical" name="LCHIMAG"> F  </i>
+   <i type="logical" name="LGAUGE"> T  </i>
+   <i type="int" name="MAGATOM">     0</i>
+   <v name="MAGDIPOL">      0.00000000      0.00000000      0.00000000</v>
+   <v name="AVECCONST">      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <separator name="response functions" >
+   <i type="logical" name="LALL_IN_ONE"> F  </i>
+   <i type="int" name="IALL_IN_ONE">    -1</i>
+   <i type="int" name="NBANDS_WAVE">    -1</i>
+   <i type="logical" name="LFINITE_TEMPERATURE"> F  </i>
+   <i type="logical" name="LADDER"> F  </i>
+   <i type="logical" name="LRPAFORCE"> F  </i>
+   <i type="logical" name="LFXC"> F  </i>
+   <i type="logical" name="LHARTREE"> T  </i>
+   <i type="int" name="IBSE">     2</i>
+   <v type="int" name="KPOINT">    -1     0     0     0</v>
+   <i type="logical" name="LTCTC"> F  </i>
+   <i type="logical" name="LTCTE"> F  </i>
+   <i type="logical" name="LTETE"> F  </i>
+   <i type="logical" name="LTRIPLET"> F  </i>
+   <i type="logical" name="LFXCEPS"> F  </i>
+   <i type="logical" name="LFXHEG"> F  </i>
+   <i type="int" name="NATURALO">     2</i>
+   <i type="logical" name="LHOLEGF"> F  </i>
+   <i type="logical" name="L2ORDER"> F  </i>
+   <i type="logical" name="LDMP1"> F  </i>
+   <i type="logical" name="LMP2LT"> F  </i>
+   <i type="logical" name="LSMP2LT"> F  </i>
+   <i type="logical" name="LGWLF"> F  </i>
+   <i name="ENCUTGW">     -1.60000002</i>
+   <i name="ENCUTGWSOFT">     -1.60000002</i>
+   <i name="ENCUTLF">     -1.00000000</i>
+   <i type="logical" name="ESF_SPLINES"> F  </i>
+   <i name="ESF_CONV">      0.01000000</i>
+   <i type="int" name="ESF_NINTER">    15</i>
+   <i type="int" name="LMAXMP2">    -1</i>
+   <i name="SCISSOR">      0.00000000</i>
+   <i type="int" name="NOMEGA">     0</i>
+   <i type="int" name="NOMEGAR">     0</i>
+   <i type="int" name="NBANDSGW">    -1</i>
+   <i type="int" name="NBANDSO">    -1</i>
+   <i type="int" name="NBANDSV">    -1</i>
+   <i type="int" name="NELMGW">     1</i>
+   <i type="int" name="NELMHF">     1</i>
+   <i type="int" name="DIM">     3</i>
+   <i type="int" name="IESPILON">     4</i>
+   <i type="int" name="ANTIRES">     0</i>
+   <i name="OMEGAMAX">    -30.00000000</i>
+   <i name="OMEGAMIN">    -30.00000000</i>
+   <i name="OMEGATL">   -200.00000000</i>
+   <i type="int" name="OMEGAGRID">     0</i>
+   <i name="CSHIFT">     -0.10000000</i>
+   <i type="logical" name="LSELFENERGY"> F  </i>
+   <i type="logical" name="LSPECTRAL"> F  </i>
+   <i type="logical" name="LSPECTRALGW"> F  </i>
+   <i type="logical" name="LSINGLES"> F  </i>
+   <i type="logical" name="LFERMIGW"> F  </i>
+   <i type="logical" name="ODDONLYGW"> F  </i>
+   <i type="logical" name="EVENONLYGW"> F  </i>
+   <i type="int" name="NKREDLFX">     1</i>
+   <i type="int" name="NKREDLFY">     1</i>
+   <i type="int" name="NKREDLFZ">     1</i>
+   <i type="int" name="MAXMEM">  2800</i>
+   <i type="int" name="TELESCOPE">     0</i>
+   <i type="int" name="NTAUPAR">    -1</i>
+   <i type="int" name="NOMEGAPAR">    -1</i>
+   <i name="DAMP_NEWTON">      0.80000001</i>
+   <i name="LAMBDA">      1.00000000</i>
+  </separator>
+  <separator name="External order field" >
+   <i name="OFIELD_KAPPA">      0.00000000</i>
+   <v name="OFIELD_K">      0.00000000      0.00000000      0.00000000</v>
+   <i name="OFIELD_Q6_NEAR">      0.00000000</i>
+   <i name="OFIELD_Q6_FAR">      0.00000000</i>
+   <i name="OFIELD_A">      0.00000000</i>
+  </separator>
+  <separator name="optional k-points parameters" >
+   <i type="int" name="KPOINTS_OPT_MODE">     1</i>
+   <i type="logical" name="LKPOINTS_OPT"> F  </i>
+  </separator>
+ </parameters>
+ <atominfo>
+  <atoms>      36 </atoms>
+  <types>       5 </types>
+  <array name="atoms" >
+   <dimension dim="1">ion</dimension>
+   <field type="string">element</field>
+   <field type="int">atomtype</field>
+   <set>
+    <rc><c>N </c><c>   1</c></rc>
+    <rc><c>N </c><c>   1</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>C </c><c>   2</c></rc>
+    <rc><c>Si</c><c>   3</c></rc>
+    <rc><c>O </c><c>   4</c></rc>
+    <rc><c>O </c><c>   4</c></rc>
+    <rc><c>O </c><c>   4</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+    <rc><c>H </c><c>   5</c></rc>
+   </set>
+  </array>
+  <array name="atomtypes" >
+   <dimension dim="1">type</dimension>
+   <field type="int">atomspertype</field>
+   <field type="string">element</field>
+   <field>mass</field>
+   <field>valence</field>
+   <field type="string">pseudopotential</field>
+   <set>
+    <rc><c>   2</c><c>N </c><c>     14.00100000</c><c>      5.00000000</c><c> PAW_PBE N 08Apr2002                    </c></rc>
+    <rc><c>   8</c><c>C </c><c>     12.01100000</c><c>      4.00000000</c><c>  PAW_PBE C 08Apr2002                   </c></rc>
+    <rc><c>   1</c><c>Si</c><c>     28.08500000</c><c>      4.00000000</c><c>  PAW_PBE Si 05Jan2001                  </c></rc>
+    <rc><c>   3</c><c>O </c><c>     16.00000000</c><c>      6.00000000</c><c>  PAW_PBE O 08Apr2002                   </c></rc>
+    <rc><c>  22</c><c>H </c><c>      1.00000000</c><c>      1.00000000</c><c>  PAW_PBE H 15Jun2001                   </c></rc>
+   </set>
+  </array>
+ </atominfo>
+ <structure name="initialpos" >
+  <crystal>
+   <varray name="basis" >
+    <v>      20.00000000       0.00000000       0.00000000 </v>
+    <v>       0.00000000      20.00000000       0.00000000 </v>
+    <v>       0.00000000       0.00000000      20.00000000 </v>
+   </varray>
+   <i name="volume">   8000.00000000 </i>
+   <varray name="rec_basis" >
+    <v>       0.05000000       0.00000000       0.00000000 </v>
+    <v>       0.00000000       0.05000000       0.00000000 </v>
+    <v>       0.00000000       0.00000000       0.05000000 </v>
+   </varray>
+  </crystal>
+  <varray name="positions" >
+   <v>       0.17323064       0.92354985       0.91149729 </v>
+   <v>       0.98924489       0.89624000       0.90902373 </v>
+   <v>       0.11073780       0.88583184       0.91356919 </v>
+   <v>       0.05179973       0.93292926       0.90683209 </v>
+   <v>       0.93056369       0.93877293       0.90383239 </v>
+   <v>       0.86663232       0.89788581       0.90476656 </v>
+   <v>       0.80403878       0.94164168       0.90006220 </v>
+   <v>       0.67264791       0.80956638       0.99095487 </v>
+   <v>       0.63622117       0.99308131       0.92799365 </v>
+   <v>       0.67034156       0.81684173       0.80202256 </v>
+   <v>       0.72471279       0.89455120       0.90039745 </v>
+   <v>       0.71929910       0.86017218       0.97431095 </v>
+   <v>       0.65896598       0.94106112       0.88569315 </v>
+   <v>       0.72507563       0.83904549       0.84108624 </v>
+   <v>       0.21267505       0.89310810       0.92087135 </v>
+   <v>       0.18069375       0.94303743       0.86521397 </v>
+   <v>       0.10753100       0.86040822       0.96179909 </v>
+   <v>       0.10699080       0.84687250       0.87467643 </v>
+   <v>       0.05758086       0.96283385       0.86054208 </v>
+   <v>       0.05257088       0.96849863       0.94837889 </v>
+   <v>       0.98834139       0.86196429       0.87145597 </v>
+   <v>       0.93100680       0.97308878       0.94657680 </v>
+   <v>       0.93135743       0.97047949       0.85846820 </v>
+   <v>       0.86725963       0.86238635       0.86298327 </v>
+   <v>       0.86543896       0.86804534       0.95056708 </v>
+   <v>       0.80323957       0.97710313       0.94193779 </v>
+   <v>       0.80567113       0.97202195       0.85443325 </v>
+   <v>       0.67906485       0.79718176       0.04364063 </v>
+   <v>       0.62117944       0.82649239       0.98294091 </v>
+   <v>       0.68137225       0.76457366       0.96106912 </v>
+   <v>       0.66981577       0.03622871       0.92569340 </v>
+   <v>       0.58682145       0.00853744       0.91087415 </v>
+   <v>       0.63262609       0.97627707       0.97995299 </v>
+   <v>       0.69004493       0.79508595       0.75607892 </v>
+   <v>       0.64182605       0.77856738       0.82877043 </v>
+   <v>       0.63701990       0.85830180       0.78966296 </v>
+  </varray>
+ </structure>
+ <calculation>
+  <scstep>
+   <time name="dav">   24.23   24.46</time>
+   <time name="total">   24.90   25.13</time>
+   <energy>
+    <i name="alphaZ">      3.64296559 </i>
+    <i name="ewald">   7179.22310152 </i>
+    <i name="hartreedc">  -9576.92623613 </i>
+    <i name="XCdc">    322.33252247 </i>
+    <i name="pawpsdc">   2399.25217935 </i>
+    <i name="pawaedc">  -2420.02080582 </i>
+    <i name="eentropy">     -0.02668372 </i>
+    <i name="bandstr">   -566.16718740 </i>
+    <i name="atom">   3381.16716332 </i>
+    <i name="e_fr_energy">    722.47701918 </i>
+    <i name="e_wo_entrp">    722.50370289 </i>
+    <i name="e_0_energy">    722.49036103 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   19.19   19.21</time>
+   <time name="total">   19.19   19.21</time>
+   <energy>
+    <i name="e_fr_energy">    184.40014479 </i>
+    <i name="e_wo_entrp">    184.41893153 </i>
+    <i name="e_0_energy">    184.40953816 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   17.49   17.52</time>
+   <time name="total">   17.50   17.52</time>
+   <energy>
+    <i name="e_fr_energy">   -201.04388639 </i>
+    <i name="e_wo_entrp">   -201.04388639 </i>
+    <i name="e_0_energy">   -201.04388639 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   15.88   15.90</time>
+   <time name="total">   15.88   15.90</time>
+   <energy>
+    <i name="e_fr_energy">   -258.77784734 </i>
+    <i name="e_wo_entrp">   -258.77784734 </i>
+    <i name="e_0_energy">   -258.77784734 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="dav">   17.04   17.06</time>
+   <time name="total">   17.92   17.95</time>
+   <energy>
+    <i name="e_fr_energy">   -260.07591884 </i>
+    <i name="e_wo_entrp">   -260.07591884 </i>
+    <i name="e_0_energy">   -260.07591884 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.19</time>
+   <time name="diis">   18.60   18.61</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.39   23.41</time>
+   <energy>
+    <i name="e_fr_energy">   -219.28038532 </i>
+    <i name="e_wo_entrp">   -219.28038532 </i>
+    <i name="e_0_energy">   -219.28038532 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.17    3.17</time>
+   <time name="diis">   18.56   18.57</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.36   23.38</time>
+   <energy>
+    <i name="e_fr_energy">   -217.36765802 </i>
+    <i name="e_wo_entrp">   -217.36765802 </i>
+    <i name="e_0_energy">   -217.36765802 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   18.56   18.57</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.34   23.37</time>
+   <energy>
+    <i name="e_fr_energy">   -217.20780183 </i>
+    <i name="e_wo_entrp">   -217.20780183 </i>
+    <i name="e_0_energy">   -217.20780183 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.21    3.21</time>
+   <time name="diis">   19.38   19.40</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   24.22   24.24</time>
+   <energy>
+    <i name="e_fr_energy">   -217.02887140 </i>
+    <i name="e_wo_entrp">   -217.02887140 </i>
+    <i name="e_0_energy">   -217.02887140 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   19.25   19.26</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   24.03   24.06</time>
+   <energy>
+    <i name="e_fr_energy">   -217.06802554 </i>
+    <i name="e_wo_entrp">   -217.06802554 </i>
+    <i name="e_0_energy">   -217.06802554 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.19    3.19</time>
+   <time name="diis">   18.57   18.58</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.38   23.39</time>
+   <energy>
+    <i name="e_fr_energy">   -217.04852916 </i>
+    <i name="e_wo_entrp">   -217.04852916 </i>
+    <i name="e_0_energy">   -217.04852916 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   18.61   18.62</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.40   23.42</time>
+   <energy>
+    <i name="e_fr_energy">   -217.08119410 </i>
+    <i name="e_wo_entrp">   -217.08119410 </i>
+    <i name="e_0_energy">   -217.08119410 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   18.62   18.63</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.42   23.43</time>
+   <energy>
+    <i name="e_fr_energy">   -217.08876319 </i>
+    <i name="e_wo_entrp">   -217.08876319 </i>
+    <i name="e_0_energy">   -217.08876319 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.21    3.21</time>
+   <time name="diis">   18.66   18.67</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.47   23.50</time>
+   <energy>
+    <i name="e_fr_energy">   -217.11140846 </i>
+    <i name="e_wo_entrp">   -217.11140846 </i>
+    <i name="e_0_energy">   -217.11140846 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   19.35   19.36</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   24.15   24.16</time>
+   <energy>
+    <i name="e_fr_energy">   -217.11393020 </i>
+    <i name="e_wo_entrp">   -217.11393020 </i>
+    <i name="e_0_energy">   -217.11393020 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   18.60   18.61</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.39   23.42</time>
+   <energy>
+    <i name="e_fr_energy">   -217.11824052 </i>
+    <i name="e_wo_entrp">   -217.11824052 </i>
+    <i name="e_0_energy">   -217.11824052 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   18.59   18.61</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.39   23.41</time>
+   <energy>
+    <i name="e_fr_energy">   -217.12152679 </i>
+    <i name="e_wo_entrp">   -217.12152679 </i>
+    <i name="e_0_energy">   -217.12152679 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   19.38   19.39</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   24.18   24.19</time>
+   <energy>
+    <i name="e_fr_energy">   -217.12387872 </i>
+    <i name="e_wo_entrp">   -217.12387872 </i>
+    <i name="e_0_energy">   -217.12387872 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.19    3.19</time>
+   <time name="diis">   18.58   18.59</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.38   23.40</time>
+   <energy>
+    <i name="e_fr_energy">   -217.12443508 </i>
+    <i name="e_wo_entrp">   -217.12443508 </i>
+    <i name="e_0_energy">   -217.12443508 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   18.63   18.65</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   23.44   23.46</time>
+   <energy>
+    <i name="e_fr_energy">   -217.12472120 </i>
+    <i name="e_wo_entrp">   -217.12472120 </i>
+    <i name="e_0_energy">   -217.12472120 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   16.18   16.20</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   20.98   21.00</time>
+   <energy>
+    <i name="e_fr_energy">   -217.12496406 </i>
+    <i name="e_wo_entrp">   -217.12496406 </i>
+    <i name="e_0_energy">   -217.12496406 </i>
+   </energy>
+  </scstep>
+  <scstep>
+   <time name="diag">    3.18    3.18</time>
+   <time name="diis">   14.79   14.81</time>
+   <time name="orth">    0.09    0.09</time>
+   <time name="total">   18.72   18.74</time>
+   <energy>
+    <i name="alphaZ">      3.64296559 </i>
+    <i name="ewald">   7179.22310152 </i>
+    <i name="hartreedc"> -10014.56488141 </i>
+    <i name="XCdc">    355.35450940 </i>
+    <i name="pawpsdc">   8073.27681935 </i>
+    <i name="pawaedc">  -8096.57306541 </i>
+    <i name="eentropy">     -0.00000000 </i>
+    <i name="bandstr">  -1098.65162511 </i>
+    <i name="atom">   3381.16716332 </i>
+    <i name="e_fr_energy">   -217.12501275 </i>
+    <i name="e_wo_entrp">   -217.12501275 </i>
+    <i name="e_0_energy">   -217.12501275 </i>
+   </energy>
+  </scstep>
+  <structure>
+   <crystal>
+    <varray name="basis" >
+     <v>      20.00000000       0.00000000       0.00000000 </v>
+     <v>       0.00000000      20.00000000       0.00000000 </v>
+     <v>       0.00000000       0.00000000      20.00000000 </v>
+    </varray>
+    <i name="volume">   8000.00000000 </i>
+    <varray name="rec_basis" >
+     <v>       0.05000000       0.00000000       0.00000000 </v>
+     <v>       0.00000000       0.05000000       0.00000000 </v>
+     <v>       0.00000000       0.00000000       0.05000000 </v>
+    </varray>
+   </crystal>
+   <varray name="positions" >
+    <v>       0.17323064       0.92354985       0.91149729 </v>
+    <v>       0.98924489       0.89624000       0.90902373 </v>
+    <v>       0.11073780       0.88583184       0.91356919 </v>
+    <v>       0.05179973       0.93292926       0.90683209 </v>
+    <v>       0.93056369       0.93877293       0.90383239 </v>
+    <v>       0.86663232       0.89788581       0.90476656 </v>
+    <v>       0.80403878       0.94164168       0.90006220 </v>
+    <v>       0.67264791       0.80956638       0.99095487 </v>
+    <v>       0.63622117       0.99308131       0.92799365 </v>
+    <v>       0.67034156       0.81684173       0.80202256 </v>
+    <v>       0.72471279       0.89455120       0.90039745 </v>
+    <v>       0.71929910       0.86017218       0.97431095 </v>
+    <v>       0.65896598       0.94106112       0.88569315 </v>
+    <v>       0.72507563       0.83904549       0.84108624 </v>
+    <v>       0.21267505       0.89310810       0.92087135 </v>
+    <v>       0.18069375       0.94303743       0.86521397 </v>
+    <v>       0.10753100       0.86040822       0.96179909 </v>
+    <v>       0.10699080       0.84687250       0.87467643 </v>
+    <v>       0.05758086       0.96283385       0.86054208 </v>
+    <v>       0.05257088       0.96849863       0.94837889 </v>
+    <v>       0.98834139       0.86196429       0.87145597 </v>
+    <v>       0.93100680       0.97308878       0.94657680 </v>
+    <v>       0.93135743       0.97047949       0.85846820 </v>
+    <v>       0.86725963       0.86238635       0.86298327 </v>
+    <v>       0.86543896       0.86804534       0.95056708 </v>
+    <v>       0.80323957       0.97710313       0.94193779 </v>
+    <v>       0.80567113       0.97202195       0.85443325 </v>
+    <v>       0.67906485       0.79718176       0.04364063 </v>
+    <v>       0.62117944       0.82649239       0.98294091 </v>
+    <v>       0.68137225       0.76457366       0.96106912 </v>
+    <v>       0.66981577       0.03622871       0.92569340 </v>
+    <v>       0.58682145       0.00853744       0.91087415 </v>
+    <v>       0.63262609       0.97627707       0.97995299 </v>
+    <v>       0.69004493       0.79508595       0.75607892 </v>
+    <v>       0.64182605       0.77856738       0.82877043 </v>
+    <v>       0.63701990       0.85830180       0.78966296 </v>
+   </varray>
+  </structure>
+  <varray name="forces" >
+   <v>      -0.00096661       0.00496458      -0.00718023 </v>
+   <v>      -0.00121551      -0.00203688       0.00276395 </v>
+   <v>       0.00199932      -0.00208232       0.00121897 </v>
+   <v>       0.00051246      -0.00569855       0.00236578 </v>
+   <v>      -0.00128855      -0.00080141       0.00076411 </v>
+   <v>       0.00433673       0.00339548      -0.00086666 </v>
+   <v>       0.00309002       0.00331982      -0.00271564 </v>
+   <v>       0.00007407       0.00187886       0.00065634 </v>
+   <v>      -0.00195653       0.00111534       0.00086791 </v>
+   <v>      -0.00034294      -0.00307082      -0.00116919 </v>
+   <v>       0.00220936       0.00216949      -0.00191658 </v>
+   <v>       0.00012203       0.00253631       0.00002152 </v>
+   <v>      -0.00200094       0.00163346       0.00139907 </v>
+   <v>      -0.00033724      -0.00051444      -0.00025725 </v>
+   <v>       0.00030409       0.00548131      -0.00522924 </v>
+   <v>      -0.00712424       0.00064122      -0.00248604 </v>
+   <v>       0.00211609       0.00282955      -0.00083748 </v>
+   <v>      -0.00126724       0.00029482       0.00313243 </v>
+   <v>      -0.00401160      -0.00232043       0.00393262 </v>
+   <v>      -0.00130292      -0.00309028      -0.00019436 </v>
+   <v>      -0.00090928       0.00112353       0.00846246 </v>
+   <v>      -0.00158796      -0.00303803       0.00021096 </v>
+   <v>       0.00159248      -0.00271215       0.00256229 </v>
+   <v>       0.00079902       0.00139555       0.00210459 </v>
+   <v>      -0.00143119      -0.00110181      -0.00420774 </v>
+   <v>       0.00043374       0.00031205       0.00003296 </v>
+   <v>       0.00141896      -0.00249613      -0.00630818 </v>
+   <v>      -0.00149310       0.00369176       0.00163261 </v>
+   <v>      -0.00135514       0.00246711      -0.00345871 </v>
+   <v>      -0.00092278       0.00176833      -0.00167581 </v>
+   <v>       0.00117589      -0.00049920       0.00193041 </v>
+   <v>       0.00014306      -0.00238573       0.00454261 </v>
+   <v>       0.00409557      -0.00178306       0.00092175 </v>
+   <v>       0.00369168      -0.00141751      -0.00033583 </v>
+   <v>       0.00125621      -0.00343389       0.00038904 </v>
+   <v>       0.00014299      -0.00253595      -0.00107345 </v>
+  </varray>
+  <varray name="stress" >
+   <v>      -0.11229066      -0.00175398       0.00115166 </v>
+   <v>      -0.00175398      -0.10939640       0.00244060 </v>
+   <v>       0.00115166       0.00244060      -0.09706462 </v>
+  </varray>
+  <energy>
+   <i name="e_fr_energy">   -217.12501275 </i>
+   <i name="e_wo_entrp">   -217.12501275 </i>
+   <i name="e_0_energy">   -217.12501275 </i>
+  </energy>
+  <time name="totalsc">  510.06  510.77</time>
+  <eigenvalues>
+   <array>
+    <dimension dim="1">band</dimension>
+    <dimension dim="2">kpoint</dimension>
+    <dimension dim="3">spin</dimension>
+    <field>eigene</field>
+    <field>occ</field>
+    <set>
+     <set comment="spin 1">
+      <set comment="kpoint 1">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4108    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6391    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>   -0.0631    0.0000 </r>
+       <r>    0.1831    0.0000 </r>
+       <r>    0.2705    0.0000 </r>
+       <r>    0.2842    0.0000 </r>
+       <r>    0.3190    0.0000 </r>
+       <r>    0.4051    0.0000 </r>
+       <r>    0.4397    0.0000 </r>
+       <r>    0.6447    0.0000 </r>
+       <r>    0.6573    0.0000 </r>
+       <r>    0.7186    0.0000 </r>
+       <r>    0.7875    0.0000 </r>
+       <r>    0.7993    0.0000 </r>
+       <r>    0.9173    0.0000 </r>
+       <r>    0.9993    0.0000 </r>
+       <r>    1.0862    0.0000 </r>
+       <r>    1.3351    0.0000 </r>
+       <r>    1.4768    0.0000 </r>
+       <r>    1.6266    0.0000 </r>
+       <r>    1.7092    0.0000 </r>
+       <r>    1.8995    0.0000 </r>
+       <r>    1.9005    0.0000 </r>
+      </set>
+      <set comment="kpoint 2">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4107    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6391    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>    0.0002    0.0000 </r>
+       <r>    0.0321    0.0000 </r>
+       <r>    0.3165    0.0000 </r>
+       <r>    0.3460    0.0000 </r>
+       <r>    0.3933    0.0000 </r>
+       <r>    0.4365    0.0000 </r>
+       <r>    0.4572    0.0000 </r>
+       <r>    0.5118    0.0000 </r>
+       <r>    0.5376    0.0000 </r>
+       <r>    0.6056    0.0000 </r>
+       <r>    0.7405    0.0000 </r>
+       <r>    0.8582    0.0000 </r>
+       <r>    1.0841    0.0000 </r>
+       <r>    1.1444    0.0000 </r>
+       <r>    1.2166    0.0000 </r>
+       <r>    1.2907    0.0000 </r>
+       <r>    1.3980    0.0000 </r>
+       <r>    1.6829    0.0000 </r>
+       <r>    1.7582    0.0000 </r>
+       <r>    1.8656    0.0000 </r>
+       <r>    1.9261    0.0000 </r>
+      </set>
+      <set comment="kpoint 3">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4107    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6391    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>   -0.0339    0.0000 </r>
+       <r>    0.1196    0.0000 </r>
+       <r>    0.2115    0.0000 </r>
+       <r>    0.3094    0.0000 </r>
+       <r>    0.4299    0.0000 </r>
+       <r>    0.4471    0.0000 </r>
+       <r>    0.4933    0.0000 </r>
+       <r>    0.5056    0.0000 </r>
+       <r>    0.5674    0.0000 </r>
+       <r>    0.6905    0.0000 </r>
+       <r>    0.7853    0.0000 </r>
+       <r>    0.8661    0.0000 </r>
+       <r>    0.9023    0.0000 </r>
+       <r>    1.0062    0.0000 </r>
+       <r>    1.2027    0.0000 </r>
+       <r>    1.3492    0.0000 </r>
+       <r>    1.5692    0.0000 </r>
+       <r>    1.6521    0.0000 </r>
+       <r>    1.6979    0.0000 </r>
+       <r>    1.8984    0.0000 </r>
+       <r>    2.0434    0.0000 </r>
+      </set>
+      <set comment="kpoint 4">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4107    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6391    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>   -0.0341    0.0000 </r>
+       <r>    0.1315    0.0000 </r>
+       <r>    0.2333    0.0000 </r>
+       <r>    0.3006    0.0000 </r>
+       <r>    0.3506    0.0000 </r>
+       <r>    0.4136    0.0000 </r>
+       <r>    0.5420    0.0000 </r>
+       <r>    0.5604    0.0000 </r>
+       <r>    0.6218    0.0000 </r>
+       <r>    0.6840    0.0000 </r>
+       <r>    0.7229    0.0000 </r>
+       <r>    0.8301    0.0000 </r>
+       <r>    0.8842    0.0000 </r>
+       <r>    1.0009    0.0000 </r>
+       <r>    1.0686    0.0000 </r>
+       <r>    1.1984    0.0000 </r>
+       <r>    1.4304    0.0000 </r>
+       <r>    1.6178    0.0000 </r>
+       <r>    1.7175    0.0000 </r>
+       <r>    1.9395    0.0000 </r>
+       <r>    2.1255    0.0000 </r>
+      </set>
+      <set comment="kpoint 5">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4107    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6391    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>    0.0214    0.0000 </r>
+       <r>    0.0661    0.0000 </r>
+       <r>    0.1919    0.0000 </r>
+       <r>    0.2375    0.0000 </r>
+       <r>    0.4605    0.0000 </r>
+       <r>    0.5150    0.0000 </r>
+       <r>    0.5525    0.0000 </r>
+       <r>    0.5786    0.0000 </r>
+       <r>    0.6223    0.0000 </r>
+       <r>    0.6629    0.0000 </r>
+       <r>    0.7621    0.0000 </r>
+       <r>    0.9047    0.0000 </r>
+       <r>    0.9269    0.0000 </r>
+       <r>    1.0270    0.0000 </r>
+       <r>    1.1750    0.0000 </r>
+       <r>    1.2325    0.0000 </r>
+       <r>    1.3357    0.0000 </r>
+       <r>    1.6738    0.0000 </r>
+       <r>    1.7675    0.0000 </r>
+       <r>    1.9076    0.0000 </r>
+       <r>    1.9423    0.0000 </r>
+      </set>
+      <set comment="kpoint 6">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4107    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6391    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>   -0.0116    0.0000 </r>
+       <r>    0.1745    0.0000 </r>
+       <r>    0.1878    0.0000 </r>
+       <r>    0.2652    0.0000 </r>
+       <r>    0.2849    0.0000 </r>
+       <r>    0.3463    0.0000 </r>
+       <r>    0.5479    0.0000 </r>
+       <r>    0.5768    0.0000 </r>
+       <r>    0.6335    0.0000 </r>
+       <r>    0.7012    0.0000 </r>
+       <r>    0.8278    0.0000 </r>
+       <r>    0.8613    0.0000 </r>
+       <r>    0.9643    0.0000 </r>
+       <r>    1.0045    0.0000 </r>
+       <r>    1.1384    0.0000 </r>
+       <r>    1.2372    0.0000 </r>
+       <r>    1.3739    0.0000 </r>
+       <r>    1.4972    0.0000 </r>
+       <r>    1.7335    0.0000 </r>
+       <r>    1.8545    0.0000 </r>
+       <r>    1.9562    0.0000 </r>
+      </set>
+      <set comment="kpoint 7">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4107    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6390    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>    0.0211    0.0000 </r>
+       <r>    0.0636    0.0000 </r>
+       <r>    0.2257    0.0000 </r>
+       <r>    0.2592    0.0000 </r>
+       <r>    0.3710    0.0000 </r>
+       <r>    0.4763    0.0000 </r>
+       <r>    0.4999    0.0000 </r>
+       <r>    0.5458    0.0000 </r>
+       <r>    0.6161    0.0000 </r>
+       <r>    0.6444    0.0000 </r>
+       <r>    0.7571    0.0000 </r>
+       <r>    0.8302    0.0000 </r>
+       <r>    0.9351    0.0000 </r>
+       <r>    1.0558    0.0000 </r>
+       <r>    1.1137    0.0000 </r>
+       <r>    1.1993    0.0000 </r>
+       <r>    1.3232    0.0000 </r>
+       <r>    1.6905    0.0000 </r>
+       <r>    1.7593    0.0000 </r>
+       <r>    1.9009    0.0000 </r>
+       <r>    1.9837    0.0000 </r>
+      </set>
+      <set comment="kpoint 8">
+       <r>  -26.8988    1.0000 </r>
+       <r>  -26.1768    1.0000 </r>
+       <r>  -26.1602    1.0000 </r>
+       <r>  -23.5722    1.0000 </r>
+       <r>  -22.7950    1.0000 </r>
+       <r>  -19.9720    1.0000 </r>
+       <r>  -18.3534    1.0000 </r>
+       <r>  -17.8233    1.0000 </r>
+       <r>  -17.4783    1.0000 </r>
+       <r>  -17.3912    1.0000 </r>
+       <r>  -16.4867    1.0000 </r>
+       <r>  -15.2298    1.0000 </r>
+       <r>  -14.7788    1.0000 </r>
+       <r>  -13.4108    1.0000 </r>
+       <r>  -12.6585    1.0000 </r>
+       <r>  -12.2747    1.0000 </r>
+       <r>  -12.1895    1.0000 </r>
+       <r>  -11.8807    1.0000 </r>
+       <r>  -11.7222    1.0000 </r>
+       <r>  -11.4650    1.0000 </r>
+       <r>  -11.2924    1.0000 </r>
+       <r>  -11.2184    1.0000 </r>
+       <r>  -11.0235    1.0000 </r>
+       <r>  -10.9323    1.0000 </r>
+       <r>  -10.8672    1.0000 </r>
+       <r>  -10.7761    1.0000 </r>
+       <r>  -10.6391    1.0000 </r>
+       <r>  -10.2707    1.0000 </r>
+       <r>   -9.5956    1.0000 </r>
+       <r>   -9.1582    1.0000 </r>
+       <r>   -8.8932    1.0000 </r>
+       <r>   -8.5008    1.0000 </r>
+       <r>   -8.4415    1.0000 </r>
+       <r>   -8.1045    1.0000 </r>
+       <r>   -7.9625    1.0000 </r>
+       <r>   -7.8497    1.0000 </r>
+       <r>   -7.3686    1.0000 </r>
+       <r>   -7.2311    1.0000 </r>
+       <r>   -6.8546    1.0000 </r>
+       <r>   -6.6127    1.0000 </r>
+       <r>   -6.4382    1.0000 </r>
+       <r>   -5.5572    1.0000 </r>
+       <r>   -5.0200    1.0000 </r>
+       <r>    0.0367    0.0000 </r>
+       <r>    0.0911    0.0000 </r>
+       <r>    0.2367    0.0000 </r>
+       <r>    0.3044    0.0000 </r>
+       <r>    0.3099    0.0000 </r>
+       <r>    0.3427    0.0000 </r>
+       <r>    0.3678    0.0000 </r>
+       <r>    0.3738    0.0000 </r>
+       <r>    0.5650    0.0000 </r>
+       <r>    0.7029    0.0000 </r>
+       <r>    0.8661    0.0000 </r>
+       <r>    0.9518    0.0000 </r>
+       <r>    1.0221    0.0000 </r>
+       <r>    1.0397    0.0000 </r>
+       <r>    1.0858    0.0000 </r>
+       <r>    1.1532    0.0000 </r>
+       <r>    1.2030    0.0000 </r>
+       <r>    1.6630    0.0000 </r>
+       <r>    1.7814    0.0000 </r>
+       <r>    1.8881    0.0000 </r>
+       <r>    2.0263    0.0000 </r>
+      </set>
+     </set>
+    </set>
+   </array>
+  </eigenvalues>
+  <separator name="orbital magnetization" >
+   <v name="MAGDIPOLOUT">      0.00000000      0.00000000      0.00000000</v>
+  </separator>
+  <dos>
+   <i name="efermi">     -4.71090820 </i>
+   <total>
+    <array>
+     <dimension dim="1">gridpoints</dimension>
+     <dimension dim="2">spin</dimension>
+     <field>energy</field>
+     <field>total</field>
+     <field>integrated</field>
+     <set>
+      <set comment="spin 1">
+       <r>   -28.3500     0.0000     0.0000 </r>
+       <r>   -28.2436     0.0000     0.0000 </r>
+       <r>   -28.1371     0.0000     0.0000 </r>
+       <r>   -28.0307     0.0000     0.0000 </r>
+       <r>   -27.9243     0.0000     0.0000 </r>
+       <r>   -27.8179     0.0000     0.0000 </r>
+       <r>   -27.7115     0.0000     0.0000 </r>
+       <r>   -27.6050     0.0000     0.0000 </r>
+       <r>   -27.4986     0.0000     0.0000 </r>
+       <r>   -27.3922     0.0000     0.0000 </r>
+       <r>   -27.2858     0.0000     0.0000 </r>
+       <r>   -27.1793     0.0000     0.0000 </r>
+       <r>   -27.0729     0.0000     0.0000 </r>
+       <r>   -26.9665     0.5206     0.0554 </r>
+       <r>   -26.8601    15.6999     1.7262 </r>
+       <r>   -26.7537     2.5721     2.0000 </r>
+       <r>   -26.6472     0.0004     2.0000 </r>
+       <r>   -26.5408     0.0000     2.0000 </r>
+       <r>   -26.4344     0.0000     2.0000 </r>
+       <r>   -26.3280     0.0002     2.0000 </r>
+       <r>   -26.2215     2.7107     2.2885 </r>
+       <r>   -26.1151    32.2115     5.7165 </r>
+       <r>   -26.0087     2.6635     6.0000 </r>
+       <r>   -25.9023     0.0002     6.0000 </r>
+       <r>   -25.7959     0.0000     6.0000 </r>
+       <r>   -25.6894     0.0000     6.0000 </r>
+       <r>   -25.5830     0.0000     6.0000 </r>
+       <r>   -25.4766     0.0000     6.0000 </r>
+       <r>   -25.3702     0.0000     6.0000 </r>
+       <r>   -25.2637     0.0000     6.0000 </r>
+       <r>   -25.1573     0.0000     6.0000 </r>
+       <r>   -25.0509     0.0000     6.0000 </r>
+       <r>   -24.9445     0.0000     6.0000 </r>
+       <r>   -24.8381     0.0000     6.0000 </r>
+       <r>   -24.7316     0.0000     6.0000 </r>
+       <r>   -24.6252     0.0000     6.0000 </r>
+       <r>   -24.5188     0.0000     6.0000 </r>
+       <r>   -24.4124     0.0000     6.0000 </r>
+       <r>   -24.3059     0.0000     6.0000 </r>
+       <r>   -24.1995     0.0000     6.0000 </r>
+       <r>   -24.0931     0.0000     6.0000 </r>
+       <r>   -23.9867     0.0000     6.0000 </r>
+       <r>   -23.8803     0.0000     6.0000 </r>
+       <r>   -23.7738     0.0000     6.0000 </r>
+       <r>   -23.6674     0.0666     6.0071 </r>
+       <r>   -23.5610    11.6705     7.2491 </r>
+       <r>   -23.4546     7.0477     7.9991 </r>
+       <r>   -23.3481     0.0082     8.0000 </r>
+       <r>   -23.2417     0.0000     8.0000 </r>
+       <r>   -23.1353     0.0000     8.0000 </r>
+       <r>   -23.0289     0.0000     8.0000 </r>
+       <r>   -22.9224     0.0029     8.0003 </r>
+       <r>   -22.8160     5.1801     8.5516 </r>
+       <r>   -22.7096    13.4620     9.9843 </r>
+       <r>   -22.6032     0.1480    10.0000 </r>
+       <r>   -22.4968     0.0000    10.0000 </r>
+       <r>   -22.3903     0.0000    10.0000 </r>
+       <r>   -22.2839     0.0000    10.0000 </r>
+       <r>   -22.1775     0.0000    10.0000 </r>
+       <r>   -22.0711     0.0000    10.0000 </r>
+       <r>   -21.9646     0.0000    10.0000 </r>
+       <r>   -21.8582     0.0000    10.0000 </r>
+       <r>   -21.7518     0.0000    10.0000 </r>
+       <r>   -21.6454     0.0000    10.0000 </r>
+       <r>   -21.5390     0.0000    10.0000 </r>
+       <r>   -21.4325     0.0000    10.0000 </r>
+       <r>   -21.3261     0.0000    10.0000 </r>
+       <r>   -21.2197     0.0000    10.0000 </r>
+       <r>   -21.1133     0.0000    10.0000 </r>
+       <r>   -21.0068     0.0000    10.0000 </r>
+       <r>   -20.9004     0.0000    10.0000 </r>
+       <r>   -20.7940     0.0000    10.0000 </r>
+       <r>   -20.6876     0.0000    10.0000 </r>
+       <r>   -20.5812     0.0000    10.0000 </r>
+       <r>   -20.4747     0.0000    10.0000 </r>
+       <r>   -20.3683     0.0000    10.0000 </r>
+       <r>   -20.2619     0.0000    10.0000 </r>
+       <r>   -20.1555     0.0000    10.0000 </r>
+       <r>   -20.0490     0.2762    10.0294 </r>
+       <r>   -19.9426    14.7070    11.5946 </r>
+       <r>   -19.8362     3.8086    11.9999 </r>
+       <r>   -19.7298     0.0011    12.0000 </r>
+       <r>   -19.6234     0.0000    12.0000 </r>
+       <r>   -19.5169     0.0000    12.0000 </r>
+       <r>   -19.4105     0.0000    12.0000 </r>
+       <r>   -19.3041     0.0000    12.0000 </r>
+       <r>   -19.1977     0.0000    12.0000 </r>
+       <r>   -19.0912     0.0000    12.0000 </r>
+       <r>   -18.9848     0.0000    12.0000 </r>
+       <r>   -18.8784     0.0000    12.0000 </r>
+       <r>   -18.7720     0.0000    12.0000 </r>
+       <r>   -18.6656     0.0000    12.0000 </r>
+       <r>   -18.5591     0.0000    12.0000 </r>
+       <r>   -18.4527     0.0468    12.0050 </r>
+       <r>   -18.3463    10.8538    13.1601 </r>
+       <r>   -18.2399     7.8801    13.9987 </r>
+       <r>   -18.1334     0.0124    14.0000 </r>
+       <r>   -18.0270     0.0000    14.0000 </r>
+       <r>   -17.9206     0.0556    14.0059 </r>
+       <r>   -17.8142    11.2525    15.2034 </r>
+       <r>   -17.7077     7.4747    15.9989 </r>
+       <r>   -17.6013     0.0149    16.0005 </r>
+       <r>   -17.4949     6.0215    16.6413 </r>
+       <r>   -17.3885    22.6418    19.0509 </r>
+       <r>   -17.2821     8.8990    19.9980 </r>
+       <r>   -17.1756     0.0189    20.0000 </r>
+       <r>   -17.0692     0.0000    20.0000 </r>
+       <r>   -16.9628     0.0000    20.0000 </r>
+       <r>   -16.8564     0.0000    20.0000 </r>
+       <r>   -16.7499     0.0000    20.0000 </r>
+       <r>   -16.6435     0.0001    20.0000 </r>
+       <r>   -16.5371     1.4465    20.1539 </r>
+       <r>   -16.4307    16.2836    21.8869 </r>
+       <r>   -16.3243     1.0628    22.0000 </r>
+       <r>   -16.2178     0.0000    22.0000 </r>
+       <r>   -16.1114     0.0000    22.0000 </r>
+       <r>   -16.0050     0.0000    22.0000 </r>
+       <r>   -15.8986     0.0000    22.0000 </r>
+       <r>   -15.7921     0.0000    22.0000 </r>
+       <r>   -15.6857     0.0000    22.0000 </r>
+       <r>   -15.5793     0.0000    22.0000 </r>
+       <r>   -15.4729     0.0000    22.0000 </r>
+       <r>   -15.3665     0.0010    22.0001 </r>
+       <r>   -15.2600     3.6911    22.3929 </r>
+       <r>   -15.1536    14.8086    23.9689 </r>
+       <r>   -15.0472     0.2923    24.0000 </r>
+       <r>   -14.9408     0.0000    24.0000 </r>
+       <r>   -14.8343     1.0906    24.1161 </r>
+       <r>   -14.7279    16.2904    25.8497 </r>
+       <r>   -14.6215     1.4119    26.0000 </r>
+       <r>   -14.5151     0.0001    26.0000 </r>
+       <r>   -14.4087     0.0000    26.0000 </r>
+       <r>   -14.3022     0.0000    26.0000 </r>
+       <r>   -14.1958     0.0000    26.0000 </r>
+       <r>   -14.0894     0.0000    26.0000 </r>
+       <r>   -13.9830     0.0000    26.0000 </r>
+       <r>   -13.8765     0.0000    26.0000 </r>
+       <r>   -13.7701     0.0000    26.0000 </r>
+       <r>   -13.6637     0.0000    26.0000 </r>
+       <r>   -13.5573     0.0003    26.0000 </r>
+       <r>   -13.4509     2.4110    26.2566 </r>
+       <r>   -13.3444    15.8113    27.9393 </r>
+       <r>   -13.2380     0.5704    28.0000 </r>
+       <r>   -13.1316     0.0000    28.0000 </r>
+       <r>   -13.0252     0.0000    28.0000 </r>
+       <r>   -12.9187     0.0000    28.0000 </r>
+       <r>   -12.8123     0.0001    28.0000 </r>
+       <r>   -12.7059     1.6912    28.1800 </r>
+       <r>   -12.5995    16.2085    29.9049 </r>
+       <r>   -12.4930     0.8931    30.0000 </r>
+       <r>   -12.3866     0.0145    30.0015 </r>
+       <r>   -12.2802     8.3107    30.8860 </r>
+       <r>   -12.1738    23.0546    33.3395 </r>
+       <r>   -12.0674     6.2011    33.9995 </r>
+       <r>   -11.9609     0.2239    34.0233 </r>
+       <r>   -11.8545    14.2677    35.5417 </r>
+       <r>   -11.7481     8.6675    36.4641 </r>
+       <r>   -11.6417    14.2187    37.9773 </r>
+       <r>   -11.5352     0.6553    38.0470 </r>
+       <r>   -11.4288    15.4787    39.6943 </r>
+       <r>   -11.3224     6.6283    40.3997 </r>
+       <r>   -11.2160    24.6554    43.0236 </r>
+       <r>   -11.1096     9.2950    44.0128 </r>
+       <r>   -11.0031    13.7850    45.4798 </r>
+       <r>   -10.8967    24.5293    48.0903 </r>
+       <r>   -10.7903    24.1405    50.6594 </r>
+       <r>   -10.6839    14.4377    52.1959 </r>
+       <r>   -10.5774    16.1873    53.9186 </r>
+       <r>   -10.4710     0.7650    54.0000 </r>
+       <r>   -10.3646     0.0743    54.0079 </r>
+       <r>   -10.2582    11.9218    55.2767 </r>
+       <r>   -10.1518     6.7897    55.9992 </r>
+       <r>   -10.0453     0.0072    56.0000 </r>
+       <r>    -9.9389     0.0000    56.0000 </r>
+       <r>    -9.8325     0.0000    56.0000 </r>
+       <r>    -9.7261     0.0021    56.0002 </r>
+       <r>    -9.6196     4.6670    56.4969 </r>
+       <r>    -9.5132    13.9381    57.9802 </r>
+       <r>    -9.4068     0.1858    58.0000 </r>
+       <r>    -9.3004     0.0005    58.0001 </r>
+       <r>    -9.1940     2.9254    58.3114 </r>
+       <r>    -9.0875    15.4373    59.9543 </r>
+       <r>    -8.9811     0.5508    60.0129 </r>
+       <r>    -8.8747    13.0246    61.3990 </r>
+       <r>    -8.7683     5.6436    61.9996 </r>
+       <r>    -8.6618     0.0039    62.0000 </r>
+       <r>    -8.5554     1.1589    62.1233 </r>
+       <r>    -8.4490    24.0983    64.6879 </r>
+       <r>    -8.3426    12.2802    65.9948 </r>
+       <r>    -8.2362     0.0504    66.0002 </r>
+       <r>    -8.1297     4.4675    66.4756 </r>
+       <r>    -8.0233    14.9215    68.0636 </r>
+       <r>    -7.9169    16.8787    69.8599 </r>
+       <r>    -7.8105    17.5951    71.7324 </r>
+       <r>    -7.7040     2.5140    72.0000 </r>
+       <r>    -7.5976     0.0004    72.0000 </r>
+       <r>    -7.4912     0.0049    72.0005 </r>
+       <r>    -7.3848     6.0728    72.6468 </r>
+       <r>    -7.2783    14.3194    74.1707 </r>
+       <r>    -7.1719    16.3039    75.9058 </r>
+       <r>    -7.0655     0.8850    76.0000 </r>
+       <r>    -6.9591     0.0293    76.0031 </r>
+       <r>    -6.8527     9.7728    77.0432 </r>
+       <r>    -6.7462     8.9719    77.9980 </r>
+       <r>    -6.6398     4.1846    78.4433 </r>
+       <r>    -6.5334    14.4607    79.9823 </r>
+       <r>    -6.4270    11.9138    81.2502 </r>
+       <r>    -6.3205     7.0378    81.9991 </r>
+       <r>    -6.2141     0.0082    82.0000 </r>
+       <r>    -6.1077     0.0000    82.0000 </r>
+       <r>    -6.0013     0.0000    82.0000 </r>
+       <r>    -5.8949     0.0000    82.0000 </r>
+       <r>    -5.7884     0.0000    82.0000 </r>
+       <r>    -5.6820     0.0039    82.0004 </r>
+       <r>    -5.5756     5.6661    82.6034 </r>
+       <r>    -5.4692    13.0032    83.9872 </r>
+       <r>    -5.3627     0.1198    84.0000 </r>
+       <r>    -5.2563     0.0000    84.0000 </r>
+       <r>    -5.1499     0.0022    84.0002 </r>
+       <r>    -5.0435     4.7554    84.5063 </r>
+       <r>    -4.9371    13.8569    85.9810 </r>
+       <r>    -4.8306     0.1785    86.0000 </r>
+       <r>    -4.7242     0.0000    86.0000 </r>
+       <r>    -4.6178     0.0000    86.0000 </r>
+       <r>    -4.5114     0.0000    86.0000 </r>
+       <r>    -4.4049     0.0000    86.0000 </r>
+       <r>    -4.2985     0.0000    86.0000 </r>
+       <r>    -4.1921     0.0000    86.0000 </r>
+       <r>    -4.0857     0.0000    86.0000 </r>
+       <r>    -3.9793     0.0000    86.0000 </r>
+       <r>    -3.8728     0.0000    86.0000 </r>
+       <r>    -3.7664     0.0000    86.0000 </r>
+       <r>    -3.6600     0.0000    86.0000 </r>
+       <r>    -3.5536     0.0000    86.0000 </r>
+       <r>    -3.4471     0.0000    86.0000 </r>
+       <r>    -3.3407     0.0000    86.0000 </r>
+       <r>    -3.2343     0.0000    86.0000 </r>
+       <r>    -3.1279     0.0000    86.0000 </r>
+       <r>    -3.0215     0.0000    86.0000 </r>
+       <r>    -2.9150     0.0000    86.0000 </r>
+       <r>    -2.8086     0.0000    86.0000 </r>
+       <r>    -2.7022     0.0000    86.0000 </r>
+       <r>    -2.5958     0.0000    86.0000 </r>
+       <r>    -2.4893     0.0000    86.0000 </r>
+       <r>    -2.3829     0.0000    86.0000 </r>
+       <r>    -2.2765     0.0000    86.0000 </r>
+       <r>    -2.1701     0.0000    86.0000 </r>
+       <r>    -2.0636     0.0000    86.0000 </r>
+       <r>    -1.9572     0.0000    86.0000 </r>
+       <r>    -1.8508     0.0000    86.0000 </r>
+       <r>    -1.7444     0.0000    86.0000 </r>
+       <r>    -1.6380     0.0000    86.0000 </r>
+       <r>    -1.5315     0.0000    86.0000 </r>
+       <r>    -1.4251     0.0000    86.0000 </r>
+       <r>    -1.3187     0.0000    86.0000 </r>
+       <r>    -1.2123     0.0000    86.0000 </r>
+       <r>    -1.1058     0.0000    86.0000 </r>
+       <r>    -0.9994     0.0000    86.0000 </r>
+       <r>    -0.8930     0.0000    86.0000 </r>
+       <r>    -0.7866     0.0000    86.0000 </r>
+       <r>    -0.6802     0.0000    86.0000 </r>
+       <r>    -0.5737     0.0000    86.0000 </r>
+       <r>    -0.4673     0.0000    86.0000 </r>
+       <r>    -0.3609     0.0000    86.0000 </r>
+       <r>    -0.2545     0.0000    86.0000 </r>
+       <r>    -0.1480     0.0223    86.0024 </r>
+       <r>    -0.0416     4.6365    86.4958 </r>
+       <r>     0.0648    18.0253    88.4141 </r>
+       <r>     0.1712    13.7708    89.8796 </r>
+       <r>     0.2776    25.8184    92.6273 </r>
+       <r>     0.3841    32.6621    96.1033 </r>
+       <r>     0.4905    27.3719    99.0162 </r>
+       <r>     0.5969    32.8989   102.5174 </r>
+       <r>     0.7033    27.8095   105.4770 </r>
+       <r>     0.8098    21.5324   107.7685 </r>
+       <r>     0.9162    23.8983   110.3118 </r>
+       <r>     1.0226    21.5632   112.6066 </r>
+       <r>     1.1290    21.1604   114.8586 </r>
+       <r>     1.2354    20.2838   117.0172 </r>
+       <r>     1.3419    12.6002   118.3582 </r>
+       <r>     1.4483    10.4672   119.4721 </r>
+       <r>     1.5547     5.7540   120.0845 </r>
+       <r>     1.6611    10.8376   121.2378 </r>
+       <r>     1.7676    20.5661   123.4265 </r>
+       <r>     1.8740    12.1563   124.7202 </r>
+       <r>     1.9804    21.3119   126.9883 </r>
+       <r>     2.0868     7.1141   127.7454 </r>
+       <r>     2.1932     2.3272   127.9931 </r>
+       <r>     2.2997     0.0651   128.0000 </r>
+       <r>     2.4061     0.0000   128.0000 </r>
+       <r>     2.5125     0.0000   128.0000 </r>
+       <r>     2.6189     0.0000   128.0000 </r>
+       <r>     2.7254     0.0000   128.0000 </r>
+       <r>     2.8318     0.0000   128.0000 </r>
+       <r>     2.9382     0.0000   128.0000 </r>
+       <r>     3.0446     0.0000   128.0000 </r>
+       <r>     3.1511     0.0000   128.0000 </r>
+       <r>     3.2575     0.0000   128.0000 </r>
+       <r>     3.3639     0.0000   128.0000 </r>
+       <r>     3.4703     0.0000   128.0000 </r>
+       <r>     3.5767     0.0000   128.0000 </r>
+      </set>
+     </set>
+    </array>
+   </total>
+  </dos>
+ </calculation>
+ <structure name="finalpos" >
+  <crystal>
+   <varray name="basis" >
+    <v>      20.00000000       0.00000000       0.00000000 </v>
+    <v>       0.00000000      20.00000000       0.00000000 </v>
+    <v>       0.00000000       0.00000000      20.00000000 </v>
+   </varray>
+   <i name="volume">   8000.00000000 </i>
+   <varray name="rec_basis" >
+    <v>       0.05000000       0.00000000       0.00000000 </v>
+    <v>       0.00000000       0.05000000       0.00000000 </v>
+    <v>       0.00000000       0.00000000       0.05000000 </v>
+   </varray>
+  </crystal>
+  <varray name="positions" >
+   <v>       0.17323064       0.92354985       0.91149729 </v>
+   <v>       0.98924489       0.89624000       0.90902373 </v>
+   <v>       0.11073780       0.88583184       0.91356919 </v>
+   <v>       0.05179973       0.93292926       0.90683209 </v>
+   <v>       0.93056369       0.93877293       0.90383239 </v>
+   <v>       0.86663232       0.89788581       0.90476656 </v>
+   <v>       0.80403878       0.94164168       0.90006220 </v>
+   <v>       0.67264791       0.80956638       0.99095487 </v>
+   <v>       0.63622117       0.99308131       0.92799365 </v>
+   <v>       0.67034156       0.81684173       0.80202256 </v>
+   <v>       0.72471279       0.89455120       0.90039745 </v>
+   <v>       0.71929910       0.86017218       0.97431095 </v>
+   <v>       0.65896598       0.94106112       0.88569315 </v>
+   <v>       0.72507563       0.83904549       0.84108624 </v>
+   <v>       0.21267505       0.89310810       0.92087135 </v>
+   <v>       0.18069375       0.94303743       0.86521397 </v>
+   <v>       0.10753100       0.86040822       0.96179909 </v>
+   <v>       0.10699080       0.84687250       0.87467643 </v>
+   <v>       0.05758086       0.96283385       0.86054208 </v>
+   <v>       0.05257088       0.96849863       0.94837889 </v>
+   <v>       0.98834139       0.86196429       0.87145597 </v>
+   <v>       0.93100680       0.97308878       0.94657680 </v>
+   <v>       0.93135743       0.97047949       0.85846820 </v>
+   <v>       0.86725963       0.86238635       0.86298327 </v>
+   <v>       0.86543896       0.86804534       0.95056708 </v>
+   <v>       0.80323957       0.97710313       0.94193779 </v>
+   <v>       0.80567113       0.97202195       0.85443325 </v>
+   <v>       0.67906485       0.79718176       0.04364063 </v>
+   <v>       0.62117944       0.82649239       0.98294091 </v>
+   <v>       0.68137225       0.76457366       0.96106912 </v>
+   <v>       0.66981577       0.03622871       0.92569340 </v>
+   <v>       0.58682145       0.00853744       0.91087415 </v>
+   <v>       0.63262609       0.97627707       0.97995299 </v>
+   <v>       0.69004493       0.79508595       0.75607892 </v>
+   <v>       0.64182605       0.77856738       0.82877043 </v>
+   <v>       0.63701990       0.85830180       0.78966296 </v>
+  </varray>
+ </structure>
+</modeling>

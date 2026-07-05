@@ -1,0 +1,331 @@
+[graph-pes INFO]: Logging to graph-pes-results/mpa-fine-tune/rank-0.log
+[graph-pes INFO]: ID for this training run: mpa-fine-tune
+[graph-pes INFO]: 
+Output for this training run can be found at:
+   └─ graph-pes-results/mpa-fine-tune
+      ├─ rank-0.log         # find a verbose log here
+      ├─ model.pt           # the best model (according to valid/loss/total)
+      ├─ lammps_model.pt    # the best model deployed to LAMMPS
+      ├─ train-config.yaml  # the complete config used for this run
+      └─ summary.yaml       # the summary of the training run
+
+[graph-pes DEBUG]: Using high precision for float32 matrix multiplications.
+[graph-pes DEBUG]: Using float32 as default dtype.
+[graph-pes DEBUG]: Using seed 13 for reproducibility.
+[graph-pes DEBUG]: 
+Logging using WandbLogger(
+  project="graph-pes",
+  entity="bianchors-university-of-oxford",
+  name="mpa-fine-tune-iter3-only-AEAPTMS",
+  id="mpa-fine-tune",
+  save_dir="graph-pes-results"
+)
+
+[graph-pes DEBUG]: Callbacks: [OffsetLogger(root=graph-pes-results/mpa-fine-tune), ScalesLogger(root=graph-pes-results/mpa-fine-tune), <graph_pes.training.callbacks.ModelTimer object at 0x7f6b2ca53b60>, SaveBestModel(root=graph-pes-results/mpa-fine-tune), <graph_pes.training.callbacks.VerboseSWACallback object at 0x7f6b2ca53e00>, <pytorch_lightning.callbacks.progress.rich_progress.RichProgressBar object at 0x7f6b2c078050>, <pytorch_lightning.callbacks.lr_monitor.LearningRateMonitor object at 0x7f6b2c0781a0>, EarlyStoppingWithLogging(root=graph-pes-results/mpa-fine-tune), <pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint object at 0x7f6b2cd83b10>, <pytorch_lightning.callbacks.model_checkpoint.ModelCheckpoint object at 0x7f6b2cd83d90>]
+[graph-pes DEBUG]: 
+Model:
+MACEWrapper(
+  (model): ScaleShiftMACE(
+    (node_embedding): LinearNodeEmbeddingBlock(
+      (linear): Linear(89x0e -> 128x0e | 11392 weights)
+    )
+    (radial_embedding): RadialEmbeddingBlock(
+      (bessel_fn): BesselBasis(r_max=6.0, num_basis=10, trainable=False)
+      (distance_transform): AgnesiTransform(a=1.0805, q=0.9183, p=4.5791)
+      (cutoff_fn): PolynomialCutoff(p=5.0, r_max=6.0)
+    )
+    (pair_repulsion_fn): ZBLBasis(c=tensor([0.1818, 0.5099, 0.2802, 0.0282]))
+    (spherical_harmonics): SphericalHarmonics()
+    (atomic_energies_fn): AtomicEnergiesBlock(energies=[[-1.1173, 0.0010, -0.2975, -0.0178, -0.2689, -1.2617, -3.1244, -1.5484, -0.5188, -0.0124, -0.2288, -0.0095, -0.2163, -0.8264, -1.8882, -0.8916, -0.2583, -0.0493, -0.2270, -0.0928, -2.1140, -2.5005, -3.7048, -5.6026, -5.3254, -3.5200, -1.9356, -0.9352, -0.6003, -0.1651, -0.3299, -0.7797, -1.6837, -0.7694, -0.2221, -0.0336, -0.1882, -0.0683, -2.1708, -2.2858, -3.1343, -4.6021, -3.4520, -2.3807, -1.4686, -1.4773, -0.3395, -0.1684, -0.3547, -0.8364, -1.4110, -0.6574, -0.1896, -0.0086, -0.1377, -0.0346, -0.4558, -1.3309, -0.2967, -0.3039, -0.3090, -0.2547, -8.3800, -10.3890, -0.3060, -0.3068, -0.3087, -0.3161, -0.2519, -0.0643, -0.3200, -3.5277, -3.5449, -4.6566, -4.7011, -2.8826, -1.4678, -0.5027, -0.2880, -0.1245, -0.3174, -0.7764, -1.3263, -0.2683, -0.9082, -2.4765, -4.9044, -7.6338, -10.7724]])
+    (interactions): ModuleList(
+      (0): RealAgnosticDensityInteractionBlock(
+        (linear_up): Linear(128x0e -> 128x0e | 16384 weights)
+        (conv_tp): TensorProduct(128x0e x 1x0e+1x1o+1x2e+1x3o -> 128x0e+128x1o+128x2e+128x3o | 512 paths | 512 weights)
+        (conv_tp_weights): FullyConnectedNet[10, 64, 64, 64, 512]
+        (linear): Linear(128x0e+128x1o+128x2e+128x3o -> 128x0e+128x1o+128x2e+128x3o | 65536 weights)
+        (skip_tp): FullyConnectedTensorProduct(128x0e+128x1o+128x2e+128x3o x 89x0e -> 128x0e+128x1o+128x2e+128x3o | 5832704 paths | 5832704 weights)
+        (reshape): reshape_irreps()
+        (density_fn): FullyConnectedNet[10, 1]
+      )
+      (1): RealAgnosticDensityResidualInteractionBlock(
+        (linear_up): Linear(128x0e+128x1o -> 128x0e+128x1o | 32768 weights)
+        (conv_tp): TensorProduct(128x0e+128x1o x 1x0e+1x1o+1x2e+1x3o -> 256x0e+384x1o+384x2e+256x3o | 1280 paths | 1280 weights)
+        (conv_tp_weights): FullyConnectedNet[10, 64, 64, 64, 1280]
+        (linear): Linear(256x0e+384x1o+384x2e+256x3o -> 128x0e+128x1o+128x2e+128x3o | 163840 weights)
+        (skip_tp): FullyConnectedTensorProduct(128x0e+128x1o x 89x0e -> 128x0e | 1458176 paths | 1458176 weights)
+        (reshape): reshape_irreps()
+        (density_fn): FullyConnectedNet[10, 1]
+      )
+    )
+    (products): ModuleList(
+      (0): EquivariantProductBasisBlock(
+        (symmetric_contractions): SymmetricContraction(
+          (contractions): ModuleList(
+            (0): Contraction(
+              (contractions_weighting): ModuleList(
+                (0-1): 2 x GraphModule()
+              )
+              (contractions_features): ModuleList(
+                (0-1): 2 x GraphModule()
+              )
+              (weights): ParameterList(
+                  (0): Parameter containing: [torch.float32 of size 89x4x128]
+                  (1): Parameter containing: [torch.float32 of size 89x1x128]
+              )
+              (graph_opt_main): GraphModule()
+            )
+            (1): Contraction(
+              (contractions_weighting): ModuleList(
+                (0-1): 2 x GraphModule()
+              )
+              (contractions_features): ModuleList(
+                (0-1): 2 x GraphModule()
+              )
+              (weights): ParameterList(
+                  (0): Parameter containing: [torch.float32 of size 89x6x128]
+                  (1): Parameter containing: [torch.float32 of size 89x1x128]
+              )
+              (graph_opt_main): GraphModule()
+            )
+          )
+        )
+        (linear): Linear(128x0e+128x1o -> 128x0e+128x1o | 32768 weights)
+      )
+      (1): EquivariantProductBasisBlock(
+        (symmetric_contractions): SymmetricContraction(
+          (contractions): ModuleList(
+            (0): Contraction(
+              (contractions_weighting): ModuleList(
+                (0-1): 2 x GraphModule()
+              )
+              (contractions_features): ModuleList(
+                (0-1): 2 x GraphModule()
+              )
+              (weights): ParameterList(
+                  (0): Parameter containing: [torch.float32 of size 89x4x128]
+                  (1): Parameter containing: [torch.float32 of size 89x1x128]
+              )
+              (graph_opt_main): GraphModule()
+            )
+          )
+        )
+        (linear): Linear(128x0e -> 128x0e | 16384 weights)
+      )
+    )
+    (readouts): ModuleList(
+      (0): LinearReadoutBlock(
+        (linear): Linear(128x0e+128x1o -> 1x0e | 128 weights)
+      )
+      (1): NonLinearReadoutBlock(
+        (linear_1): Linear(128x0e -> 16x0e | 2048 weights)
+        (non_linearity): Activation [x] (16x0e -> 16x0e)
+        (linear_2): Linear(16x0e -> 1x0e | 16 weights)
+      )
+    )
+    (scale_shift): ScaleShiftBlock(scale=0.7736, shift=0.0000)
+  )
+  (z_to_one_hot): ZToOneHot()
+)
+
+[graph-pes DEBUG]: 
+Data:
+DatasetCollection(
+  train=ASEToGraphDataset(337, properties=['forces', 'energy', 'virial']),
+  valid=ASEToGraphDataset(31, properties=['forces', 'energy', 'virial']),
+  test=ASEToGraphDataset(22, properties=['forces', 'energy', 'virial'])
+)
+
+[graph-pes DEBUG]: 
+Optimizer:
+Optimizer(name="Adam", lr=0.0001)
+
+[graph-pes DEBUG]: 
+Scheduler:
+LRScheduler(
+  name="ReduceLROnPlateau",
+  factor=0.5,
+  patience=5
+)
+
+[graph-pes DEBUG]: 
+Total loss:
+TotalLoss:
+PerAtomEnergyLoss("energy", metric=RMSE())
+ForceRMSE("forces", metric=RMSE())
+PropertyLoss("virial", metric=RMSE())
+
+[graph-pes INFO]: Preparing data
+[graph-pes INFO]: Setting up datasets
+[graph-pes INFO]: Pre-fitting the model on 337 samples
+[graph-pes DEBUG]: Attempting to pre-fit MACEWrapper
+[graph-pes INFO]: 
+Attempting to automatically detect the offset energy for each element.
+We do this by first generating predictions for each training structure 
+(up to `config.fitting.max_n_pre_fit` if specified). 
+This is a slow process! If you already know the reference energies (or the
+difference in reference energies if you are fine-tuning an existing model to a
+different level of theory), 
+we recommend setting `config.fitting.auto_fit_reference_energies` to `False`
+and manually specifying a `LearnableOffset` component of your model.
+
+See the "Fine-tuning" tutorial in the docs for more information: 
+https://jla-gardner.github.io/graph-pes/quickstart/fine-tuning.html
+
+[graph-pes WARNING]: 
+We are attempting to guess the mean per-element
+contribution for a per-structure quantity (usually
+the total energy). 
+
+However, the composition of the training set is such that 
+no unique solution is possible. 
+
+This is probably because you are training on structures
+all with the same composition (e.g. all structures are
+of the form n H2O). Consider explicitly setting the
+per-element contributions if you know them, or
+including a variety of structures of different
+compositions in the training set.
+
+[graph-pes DEBUG]: Per-element means: {1: -0.7488873600959778, 6: -0.22175657749176025, 7: -0.16359366476535797, 8: -0.059982724487781525, 14: -0.019994257017970085, 35: -23.454025268554688, 53: -35.15038299560547, 55: 4.937142848968506, 82: -72.18885803222656}
+[graph-pes DEBUG]: Per-element variances: {1: 0.46432924270629883, 6: 0.01, 7: 1.344585657119751, 8: 0.01, 14: 0.01, 35: 15.778970718383789, 53: 7.945559024810791, 55: 0.01, 82: 11.357477188110352}
+[graph-pes DEBUG]: 
+Model:
+AdditionModel(
+  base=MACEWrapper(
+    (model): ScaleShiftMACE(
+      (node_embedding): LinearNodeEmbeddingBlock(
+        (linear): Linear(89x0e -> 128x0e | 11392 weights)
+      )
+      (radial_embedding): RadialEmbeddingBlock(
+        (bessel_fn): BesselBasis(r_max=6.0, num_basis=10, trainable=False)
+        (distance_transform): AgnesiTransform(a=1.0805, q=0.9183, p=4.5791)
+        (cutoff_fn): PolynomialCutoff(p=5.0, r_max=6.0)
+      )
+      (pair_repulsion_fn): ZBLBasis(c=tensor([0.1818, 0.5099, 0.2802, 0.0282]))
+      (spherical_harmonics): SphericalHarmonics()
+      (atomic_energies_fn): AtomicEnergiesBlock(energies=[[-1.1173, 0.0010, -0.2975, -0.0178, -0.2689, -1.2617, -3.1244, -1.5484, -0.5188, -0.0124, -0.2288, -0.0095, -0.2163, -0.8264, -1.8882, -0.8916, -0.2583, -0.0493, -0.2270, -0.0928, -2.1140, -2.5005, -3.7048, -5.6026, -5.3254, -3.5200, -1.9356, -0.9352, -0.6003, -0.1651, -0.3299, -0.7797, -1.6837, -0.7694, -0.2221, -0.0336, -0.1882, -0.0683, -2.1708, -2.2858, -3.1343, -4.6021, -3.4520, -2.3807, -1.4686, -1.4773, -0.3395, -0.1684, -0.3547, -0.8364, -1.4110, -0.6574, -0.1896, -0.0086, -0.1377, -0.0346, -0.4558, -1.3309, -0.2967, -0.3039, -0.3090, -0.2547, -8.3800, -10.3890, -0.3060, -0.3068, -0.3087, -0.3161, -0.2519, -0.0643, -0.3200, -3.5277, -3.5449, -4.6566, -4.7011, -2.8826, -1.4678, -0.5027, -0.2880, -0.1245, -0.3174, -0.7764, -1.3263, -0.2683, -0.9082, -2.4765, -4.9044, -7.6338, -10.7724]])
+      (interactions): ModuleList(
+        (0): RealAgnosticDensityInteractionBlock(
+          (linear_up): Linear(128x0e -> 128x0e | 16384 weights)
+          (conv_tp): TensorProduct(128x0e x 1x0e+1x1o+1x2e+1x3o -> 128x0e+128x1o+128x2e+128x3o | 512 paths | 512 weights)
+          (conv_tp_weights): FullyConnectedNet[10, 64, 64, 64, 512]
+          (linear): Linear(128x0e+128x1o+128x2e+128x3o -> 128x0e+128x1o+128x2e+128x3o | 65536 weights)
+          (skip_tp): FullyConnectedTensorProduct(128x0e+128x1o+128x2e+128x3o x 89x0e -> 128x0e+128x1o+128x2e+128x3o | 5832704 paths | 5832704 weights)
+          (reshape): reshape_irreps()
+          (density_fn): FullyConnectedNet[10, 1]
+        )
+        (1): RealAgnosticDensityResidualInteractionBlock(
+          (linear_up): Linear(128x0e+128x1o -> 128x0e+128x1o | 32768 weights)
+          (conv_tp): TensorProduct(128x0e+128x1o x 1x0e+1x1o+1x2e+1x3o -> 256x0e+384x1o+384x2e+256x3o | 1280 paths | 1280 weights)
+          (conv_tp_weights): FullyConnectedNet[10, 64, 64, 64, 1280]
+          (linear): Linear(256x0e+384x1o+384x2e+256x3o -> 128x0e+128x1o+128x2e+128x3o | 163840 weights)
+          (skip_tp): FullyConnectedTensorProduct(128x0e+128x1o x 89x0e -> 128x0e | 1458176 paths | 1458176 weights)
+          (reshape): reshape_irreps()
+          (density_fn): FullyConnectedNet[10, 1]
+        )
+      )
+      (products): ModuleList(
+        (0): EquivariantProductBasisBlock(
+          (symmetric_contractions): SymmetricContraction(
+            (contractions): ModuleList(
+              (0): Contraction(
+                (contractions_weighting): ModuleList(
+                  (0-1): 2 x GraphModule()
+                )
+                (contractions_features): ModuleList(
+                  (0-1): 2 x GraphModule()
+                )
+                (weights): ParameterList(
+                    (0): Parameter containing: [torch.float32 of size 89x4x128]
+                    (1): Parameter containing: [torch.float32 of size 89x1x128]
+                )
+                (graph_opt_main): GraphModule()
+              )
+              (1): Contraction(
+                (contractions_weighting): ModuleList(
+                  (0-1): 2 x GraphModule()
+                )
+                (contractions_features): ModuleList(
+                  (0-1): 2 x GraphModule()
+                )
+                (weights): ParameterList(
+                    (0): Parameter containing: [torch.float32 of size 89x6x128]
+                    (1): Parameter containing: [torch.float32 of size 89x1x128]
+                )
+                (graph_opt_main): GraphModule()
+              )
+            )
+          )
+          (linear): Linear(128x0e+128x1o -> 128x0e+128x1o | 32768 weights)
+        )
+        (1): EquivariantProductBasisBlock(
+          (symmetric_contractions): SymmetricContraction(
+            (contractions): ModuleList(
+              (0): Contraction(
+                (contractions_weighting): ModuleList(
+                  (0-1): 2 x GraphModule()
+                )
+                (contractions_features): ModuleList(
+                  (0-1): 2 x GraphModule()
+                )
+                (weights): ParameterList(
+                    (0): Parameter containing: [torch.float32 of size 89x4x128]
+                    (1): Parameter containing: [torch.float32 of size 89x1x128]
+                )
+                (graph_opt_main): GraphModule()
+              )
+            )
+          )
+          (linear): Linear(128x0e -> 128x0e | 16384 weights)
+        )
+      )
+      (readouts): ModuleList(
+        (0): LinearReadoutBlock(
+          (linear): Linear(128x0e+128x1o -> 1x0e | 128 weights)
+        )
+        (1): NonLinearReadoutBlock(
+          (linear_1): Linear(128x0e -> 16x0e | 2048 weights)
+          (non_linearity): Activation [x] (16x0e -> 16x0e)
+          (linear_2): Linear(16x0e -> 1x0e | 16 weights)
+        )
+      )
+      (scale_shift): ScaleShiftBlock(scale=0.7736, shift=0.0000)
+    )
+    (z_to_one_hot): ZToOneHot()
+  ),
+  auto_offset=LearnableOffset({'H': -0.749, 'Br': -23.5, 'C': -0.222, 'N': -0.164, 'O': -0.06, 'Si': -0.02, 'Pb': -72.2, 'I': -35.2, 'Cs': 4.94}, trainable=True)
+)
+
+[graph-pes INFO]: 
+Number of learnable params:
+    base (MACEWrapper)           : 9,063,204
+    auto_offset (LearnableOffset): 9
+
+[graph-pes INFO]: Sanity checking the model...
+[graph-pes INFO]: Starting fit...
+[graph-pes DEBUG]: 
+Using LR scheduler config:
+{'interval': 'epoch', 'frequency': 1, 'monitor': 'valid/loss/total', 'strict': True}
+
+[graph-pes ERROR]: 
+Training failed: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript, serialized code (most recent call last):
+  File "code/__torch__/torch/fx/graph_module/___torch_mangle_47.py", line 143, in forward
+    reshape_34 = torch.reshape(einsum_23, [getitem_4, 896])
+    _17 = [reshape_12, reshape_14, reshape_17, reshape_20, reshape_22, reshape_25, reshape_27, reshape_29, reshape_32, reshape_34]
+    cat = torch.cat(_17, 1)
+          ~~~~~~~~~ <--- HERE
+    return torch.reshape(cat, add_3)
+
+Traceback of TorchScript, original code (most recent call last):
+  File "<eval_with_key>.639", line 115, in forward
+    einsum_23 = torch.functional.einsum('dbca,dbc->dba', tensordot_3, reshape_33);  tensordot_3 = reshape_33 = None
+    reshape_34 = einsum_23.reshape(getitem_4, 896);  einsum_23 = getitem_4 = None
+    cat = torch.cat([reshape_12, reshape_14, reshape_17, reshape_20, reshape_22, reshape_25, reshape_27, reshape_29, reshape_32, reshape_34], dim = 1);  reshape_12 = reshape_14 = reshape_17 = reshape_20 = reshape_22 = reshape_25 = reshape_27 = reshape_29 = reshape_32 = reshape_34 = None
+          ~~~~~~~~~ <--- HERE
+    reshape_35 = cat.reshape(add_3);  cat = add_3 = None
+    return reshape_35
+RuntimeError: CUDA out of memory. Tried to allocate 1.21 GiB. GPU 0 has a total capacity of 47.36 GiB of which 502.81 MiB is free. Process 2423442 has 12.48 GiB memory in use. Process 2425643 has 15.37 GiB memory in use. Process 2425954 has 13.50 GiB memory in use. Including non-PyTorch memory, this process has 5.46 GiB memory in use. Of the allocated memory 4.53 GiB is allocated by PyTorch, and 447.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+[graph-pes INFO]: Loading best weights from ""
+[graph-pes ERROR]: Failed to load best weights: [Errno 2] No such file or directory: ''
